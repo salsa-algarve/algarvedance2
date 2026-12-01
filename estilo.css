@@ -97,3 +97,18 @@ footer{border-top:1px solid var(--line);margin-top:24px;padding:22px 0 90px;font
 footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0}
 .wa{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.18);z-index:20}
 .wa svg{width:30px;height:30px;fill:#fff}
+textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid #ccc;border-radius:10px;background:#fff;color:var(--ink);min-height:90px}
+.photo{margin:24px -16px 8px}
+.photo img{display:block;width:100%;height:auto}
+@media (min-width:752px){.photo{margin:24px 0 8px}.photo img{border-radius:18px}}
+.photo p{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--muted);padding:10px 16px 0;margin:0}
+.revs{display:grid;gap:10px;margin:14px 0}
+.rev{border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;display:block}
+.rev .st5{color:var(--red);letter-spacing:.1em}
+.rev p{margin:6px 0}
+.rev small{color:var(--muted)}
+.big5{display:flex;align-items:center;gap:12px;text-decoration:none;margin:10px 0}
+.big5 b{font-family:var(--display);font-weight:400;font-size:56px;line-height:1}
+.offer{display:grid;grid-template-columns:44px 1fr;gap:4px 12px}
+.offer .n{font-family:var(--display);font-size:34px;color:var(--red);line-height:1}
+.hint-row{font-size:14px;color:var(--muted);margin-top:6px}

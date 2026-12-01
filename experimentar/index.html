@@ -32,14 +32,14 @@
 <section>
   <p class="eyebrow"><span data-pt>Aula experimental grátis</span><span data-en>Free trial class</span></p>
   <h1><span data-pt>Experimenta uma <b>aula</b>.</span><span data-en>Try a <b>class</b>.</span></h1>
-  <p class="lead"><span data-pt>Já danças? Vem a uma aula normal da turma e só depois decides.</span><span data-en>Already dance? Join a regular class and only then decide.</span></p>
+  <p class="lead"><span data-pt>Vem a uma aula normal da turma e só depois decides.</span><span data-en>Join a regular class and only then decide.</span></p>
 
   <ul class="rules">
     <li><b><span data-pt>Grátis e sem compromisso.</span><span data-en>Free, no strings attached.</span></b><span data-pt>Vens a uma aula normal da turma, com os alunos de sempre.</span><span data-en>You join a regular class, with the usual students.</span></li>
     <li class="hot"><b><span data-pt>Só 3 por mês.</span><span data-en>Only 3 a month.</span></b><span data-pt>Aceitamos 3 aulas experimentais por mês, para não desequilibrar as turmas. Se o mês já estiver cheio, marcamos para o seguinte.</span><span data-en>We take 3 trial classes a month so the groups stay balanced. If this month is full, we'll book you for the next one.</span></li>
     <li class="hot"><b><span data-pt>Só com marcação.</span><span data-en>Booking required.</span></b><span data-pt>Faz o pedido aqui e espera pela nossa confirmação do dia. Sem marcação não há aula experimental.</span><span data-en>Request it here and wait for us to confirm the day. No booking, no trial class.</span></li>
-    <li><b><span data-pt>Nível intermédio exige experiência.</span><span data-en>Intermediate needs experience.</span></b><span data-pt>As turmas intermédias são para quem já dança essa dança.</span><span data-en>Intermediate groups are for people who already dance that style.</span></li>
-    <li><b><span data-pt>Nunca dançaste?</span><span data-en>Never danced?</span></b><span data-pt>Então começa pela <a href="/#cursos">aula aberta grátis de 6 de janeiro</a>, nas turmas do zero de quarta em Faro. Aí não precisas de marcar.</span><span data-en>Then start with the <a href="/#cursos">free open class on 6 January</a>, at the Wednesday beginner classes in Faro. No booking needed there.</span></li>
+    <li><b><span data-pt>Em Faro, só nível intermédio.</span><span data-en>In Faro, intermediate only.</span></b><span data-pt>As terças e sextas de Faro são para quem já dança essa dança. Se nunca dançaste e queres Faro, começa pela <a href="/faro/#aberta">aula aberta grátis de 6 de janeiro</a> (aí não precisas de marcar).</span><span data-en>Faro's Tuesdays and Fridays are for people who already dance that style. If you've never danced and want Faro, start with the <a href="/faro/#aberta">free open class on 6 January</a> (no booking needed there).</span></li>
+    <li><b><span data-pt>Nunca dançaste?</span><span data-en>Never danced?</span></b><span data-pt>Em Albufeira, Tavira e Armação de Pêra há grupo de iniciados à mesma hora: podes experimentar.</span><span data-en>In Albufeira, Tavira and Armação de Pêra there's a beginner group at the same time: you can try a class.</span></li>
   </ul>
 </section>
 
@@ -116,14 +116,14 @@
     pt:{escolhe:'Escolhe primeiro a cidade',aula:'Escolhe a aula',
       int:'Esta turma é de nível intermédio: precisas de experiência nesta dança para a acompanhar.',
       mix:'A esta hora há um grupo de iniciados e um de intermédios. Para o intermédio precisas de experiência.',
-      zero:'Se nunca dançaste, a aula experimental não é para ti: começa pela aula aberta grátis de 6 de janeiro, nas turmas do zero de quarta em Faro.',
+      zero:'Esta turma é de nível intermédio. Se nunca dançaste, começa pela aula aberta grátis de 6 de janeiro, nas turmas do zero de quarta em Faro.',mixzero:'Ótimo: entras no grupo de iniciados, que funciona à mesma hora.',
       falta:'Preenche os campos em falta.',mail:'Confirma o email.',
       erro:'O pedido não foi enviado. Tenta outra vez ou fala connosco no WhatsApp: 912 544 500.',
       envia:'A enviar…',btn:'Pedir aula experimental',btnEspera:'Ficar na lista para o próximo mês'},
     en:{escolhe:'Pick the town first',aula:'Pick the class',
       int:'This is an intermediate group: you need experience in this dance to keep up.',
       mix:'There is a beginner group and an intermediate group at this time. Intermediate needs experience.',
-      zero:"If you've never danced, the trial class isn't for you: start with the free open class on 6 January, at the Wednesday beginner classes in Faro.",
+      zero:"This is an intermediate group. If you've never danced, start with the free open class on 6 January, at the Wednesday beginner classes in Faro.",mixzero:"Great: you'll join the beginner group, which runs at the same time.",
       falta:'Fill in the missing fields.',mail:'Check the email address.',
       erro:"The request wasn't sent. Try again or message us on WhatsApp: +351 912 544 500.",
       envia:'Sending…',btn:'Request my trial class',btnEspera:'Join the list for next month'}
@@ -147,7 +147,7 @@
   }
   function renderHint(){
     var n=nivelDe(fA.value),l=L(),t='';
-    if(fE.value==='Nunca dancei')t=TXT[l].zero;else if(n)t=TXT[l][n];
+    if(fE.value==='Nunca dancei'&&n==='int')t=TXT[l].zero;else if(fE.value==='Nunca dancei'&&n==='mix')t=TXT[l].mixzero;else if(n)t=TXT[l][n];
     hint.textContent=t;hint.hidden=!t;
   }
   function renderLang(){
