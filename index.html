@@ -12,1014 +12,208 @@
 <meta property="og:description" content="Novas turmas do zero a começar a 13 de janeiro em Faro. Aula aberta gratuita a 6 de janeiro. Aulas regulares em quatro cidades.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/png" href="/favicon.png">
-<meta name="theme-color" content="#0A0806">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#0A0806; --surface:#1A1510; --card:#221D16;
-  --red:#C0392B; --gold:#D4A843; --gold-light:#F0C96A;
-  --cream:#F5EFE6; --secondary:#C4B89E; --muted:#A89C86;
-  --line:rgba(212,168,67,.18);
-  --nav-h:72px;
-}
-html{scroll-behavior:smooth}
-body{
-  background:var(--bg); color:var(--cream);
-  font-family:'DM Sans',system-ui,sans-serif; font-weight:300;
-  font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
-body::before{
-  content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.03;
-  background-image:repeating-linear-gradient(45deg,var(--gold) 0 1px,transparent 1px 14px);
-}
-h1,h2,h3,.display{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.02em}
-em,.serif{font-family:'Lora',Georgia,serif;font-style:italic;font-weight:400}
-.wrap{width:min(1120px,92vw);margin:0 auto;position:relative;z-index:1}
-section{padding:clamp(64px,9vw,120px) 0;position:relative;z-index:1}
-
-/* ---------- navbar ---------- */
-.nav{
-  position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:100;
-  background:rgba(10,8,6,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-  border-bottom:1px solid var(--line);
-}
-.nav-in{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
-.brand img{width:44px;height:44px;display:block}
-.brand-txt{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.09em;color:var(--gold);line-height:1;white-space:nowrap}
-.brand-txt small{display:block;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.2em;color:var(--secondary);text-transform:uppercase;margin-top:4px;font-weight:400}
-.nav-links{display:flex;align-items:center;gap:30px}
-.nav-links a{color:var(--secondary);text-decoration:none;font-size:13px;letter-spacing:.13em;text-transform:uppercase;transition:color .25s}
-.nav-links a:hover{color:var(--gold)}
-.lang{display:flex;border:1px solid var(--line);border-radius:2px;overflow:hidden;flex-shrink:0}
-.lang button{
-  background:transparent;border:0;color:var(--muted);font-family:'DM Sans',sans-serif;
-  font-size:11px;letter-spacing:.14em;padding:7px 11px;cursor:pointer;transition:all .25s;font-weight:500;
-}
-.lang button.on{background:var(--gold);color:var(--bg)}
-.lang button:not(.on):hover{color:var(--cream)}
-
-/* ---------- hero ---------- */
-.hero{padding-top:calc(var(--nav-h) + clamp(56px,9vw,104px));padding-bottom:clamp(56px,8vw,100px);overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(36px,6vw,80px);align-items:center}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:11px;font-size:11px;letter-spacing:.26em;
-  text-transform:uppercase;color:var(--gold);margin-bottom:26px;font-weight:500;
-}
-.eyebrow::before{content:'';width:34px;height:1px;background:var(--gold)}
-h1{font-size:clamp(52px,8.2vw,104px);color:var(--cream);margin-bottom:6px}
-h1 .accent{color:var(--gold)}
-.hero-sub{font-family:'Lora',serif;font-style:italic;font-size:clamp(19px,2.5vw,26px);color:var(--gold-light);line-height:1.45;margin-bottom:26px;font-weight:400}
-.lede{color:var(--secondary);max-width:48ch;margin-bottom:34px}
-.hero-meta{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:34px}
-.hero-meta div{padding:16px 26px 16px 0;margin-right:26px;border-right:1px solid var(--line)}
-.hero-meta div:last-child{border-right:0;margin-right:0;padding-right:0}
-.hero-meta .k{font-family:'Bebas Neue',sans-serif;font-size:27px;color:var(--gold);line-height:1}
-.hero-meta .v{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--secondary);margin-top:6px}
-
-/* ---------- badge / medalha lateral ---------- */
-.hero-card{
-  border:1px solid var(--line);background:linear-gradient(160deg,var(--card),var(--surface));
-  padding:clamp(28px,3.6vw,44px);position:relative;
-}
-.hero-card::before{content:'';position:absolute;top:-1px;left:-1px;width:44px;height:44px;border-top:2px solid var(--gold);border-left:2px solid var(--gold)}
-.hero-card::after{content:'';position:absolute;bottom:-1px;right:-1px;width:44px;height:44px;border-bottom:2px solid var(--gold);border-right:2px solid var(--gold)}
-.hc-label{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--secondary);margin-bottom:16px}
-.hc-price{font-family:'Bebas Neue',sans-serif;font-size:clamp(60px,9vw,86px);color:var(--cream);line-height:.86}
-.hc-price sup{font-size:.36em;color:var(--gold);vertical-align:super;margin-left:5px}
-.hc-note{font-family:'Lora',serif;font-style:italic;color:var(--gold-light);font-size:15px;margin-top:8px}
-.hc-rule{height:1px;background:var(--line);margin:22px 0}
-.hc-row{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;padding:7px 0;color:var(--secondary)}
-.hc-row b{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.03em;color:var(--cream);font-weight:400}
-.hc-row.past{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--red)}
-.hc-row.past b{color:var(--muted)}
-
-/* ---------- botões ---------- */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:11px;
-  font-family:'Bebas Neue',sans-serif;font-size:19px;letter-spacing:.11em;
-  padding:17px 34px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:all .28s;
-}
-.btn-primary{background:var(--red);color:#fff}
-.btn-primary:hover{background:#A93226;transform:translateY(-2px);box-shadow:0 12px 30px rgba(192,57,43,.32)}
-.btn-ghost{border-color:var(--line);color:var(--gold);background:transparent}
-.btn-ghost:hover{border-color:var(--gold);background:rgba(212,168,67,.07);color:var(--gold-light)}
-.btn-row{display:flex;flex-wrap:wrap;gap:14px}
-.btn-sub{font-size:13px;letter-spacing:.09em;color:var(--secondary);margin-top:13px;text-transform:uppercase}
-
-/* ---------- cabeçalhos de secção ---------- */
-.sec-head{margin-bottom:clamp(34px,4.6vw,56px);max-width:62ch}
-.sec-head .eyebrow{margin-bottom:16px}
-h2{font-size:clamp(34px,5vw,58px);color:var(--cream);margin-bottom:14px}
-h2 em{color:var(--gold);font-size:.94em}
-.sec-head p{color:var(--secondary)}
-.rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:0 0 clamp(30px,4vw,48px)}
-
-/* ---------- cards ---------- */
-.grid{display:grid;gap:clamp(16px,2vw,24px)}
-.g3{grid-template-columns:repeat(3,1fr)}
-.g2{grid-template-columns:repeat(2,1fr)}
-.card{border:1px solid var(--line);background:var(--card);padding:clamp(24px,3vw,34px);transition:border-color .3s,transform .3s}
-.card:hover{border-color:rgba(212,168,67,.4);transform:translateY(-3px)}
-.card h3{font-size:25px;color:var(--gold);margin-bottom:11px}
-.card p{font-size:15px;color:var(--secondary)}
-.card .num{font-family:'Bebas Neue',sans-serif;font-size:41px;color:var(--red);line-height:1;margin-bottom:12px;display:block}
-.card .tag{display:inline-block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);border:1px solid var(--line);padding:5px 10px;margin-top:15px}
-
-
-/* ---------- críticas Google ---------- */
-.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
-.rev{border:1px solid var(--line);background:var(--card);padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column}
-.rev .stars{color:var(--gold);font-size:16px;letter-spacing:.16em;margin-bottom:14px}
-.rev blockquote{font-family:'Lora',Georgia,serif;font-style:italic;font-size:17px;color:var(--cream);line-height:1.55;margin-bottom:18px}
-.rev .who{margin-top:auto;font-size:13px;color:var(--secondary);letter-spacing:.04em}
-.rev .who b{display:block;font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:.06em;color:var(--gold);font-weight:400;margin-bottom:2px}
-.g-badge{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);background:var(--card);padding:12px 18px;font-size:14px;color:var(--secondary);margin-top:28px;text-decoration:none;transition:border-color .3s}
-.g-badge:hover{border-color:var(--gold)}
-.g-badge b{font-family:'Bebas Neue',sans-serif;font-size:21px;color:var(--gold);font-weight:400;letter-spacing:.04em}
-.maps-link{display:inline-flex;align-items:center;gap:9px;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(212,168,67,.4);padding-bottom:1px;transition:color .25s,border-color .25s}
-.maps-link:hover{color:var(--gold-light);border-color:var(--gold-light)}
-.maps-link svg{width:15px;height:15px;fill:currentColor;flex-shrink:0}
-
-/* objeções */
-.obj{border-left:2px solid var(--red);padding:4px 0 4px 24px;margin-bottom:30px}
-.obj .q{font-family:'Lora',serif;font-style:italic;font-size:21px;color:var(--cream);margin-bottom:9px}
-.obj .a{color:var(--secondary);font-size:16px}
-
-/* ---------- tabela de horários ---------- */
-.tbl-wrap{border:1px solid var(--line);overflow-x:auto;background:var(--card)}
-table{width:100%;border-collapse:collapse;min-width:520px}
-th{
-  background:var(--surface);font-family:'DM Sans',sans-serif;font-weight:500;
-  font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--secondary);
-  padding:15px 20px;text-align:left;border-bottom:1px solid var(--line);
-}
-td{padding:17px 20px;border-bottom:1px solid rgba(212,168,67,.09);font-size:15px;color:var(--secondary);vertical-align:middle}
-tr:last-child td{border-bottom:0}
-tbody tr{transition:background .25s}
-tbody tr:hover{background:rgba(212,168,67,.035)}
-tbody tr.is-this{background:rgba(212,168,67,.06)}
-td.time{font-family:'Bebas Neue',sans-serif;font-size:25px;color:var(--cream);letter-spacing:.03em;width:1%;white-space:nowrap}
-.badge{
-  display:inline-block;font-family:'DM Sans',sans-serif;font-weight:500;font-size:10px;
-  letter-spacing:.17em;text-transform:uppercase;padding:5px 12px;border:1px solid;white-space:nowrap;
-}
-.b-salsa{color:#E8776A;border-color:rgba(192,57,43,.55);background:rgba(192,57,43,.13)}
-.b-bachata{color:var(--gold-light);border-color:rgba(212,168,67,.5);background:rgba(212,168,67,.11)}
-.b-roda{color:#B79BD6;border-color:rgba(150,110,200,.5);background:rgba(150,110,200,.13)}
-.b-cur{color:var(--bg);background:var(--gold);border-color:var(--gold)}
-.b-kizomba{color:#8FE0D6;border-color:rgba(47,158,146,.55);background:rgba(47,158,146,.15)}
-
-/* ---------- preços ---------- */
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.8vw,20px)}
-.tier{border:1px solid var(--line);background:var(--card);padding:clamp(24px,3vw,32px);position:relative;display:flex;flex-direction:column}
-.tier.now{border-color:var(--gold);background:linear-gradient(165deg,rgba(212,168,67,.09),var(--card))}
-.tier.now::before{
-  content:'A DECORRER';position:absolute;top:0;right:0;background:var(--gold);color:var(--bg);
-  font-family:'DM Sans',sans-serif;font-weight:500;font-size:9px;letter-spacing:.2em;padding:5px 11px;
-}
-.tier .t-n{font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:.2em;color:var(--gold);margin-bottom:3px}
-.tier .t-d{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--secondary);margin-bottom:22px}
-.tier .t-p{font-family:'Bebas Neue',sans-serif;font-size:clamp(46px,6.4vw,62px);color:var(--cream);line-height:.9}
-.tier .t-p sup{font-size:.34em;color:var(--gold);vertical-align:super;margin-left:4px}
-.tier .t-u{font-size:13px;color:var(--secondary);margin:8px 0 20px;letter-spacing:.06em}
-.tier ul{list-style:none;font-size:13px;color:var(--secondary);margin-top:auto;border-top:1px solid var(--line);padding-top:16px}
-.tier li{display:flex;justify-content:space-between;padding:5px 0}
-.tier li b{font-family:'Bebas Neue',sans-serif;font-size:17px;color:var(--cream);font-weight:400;letter-spacing:.03em}
-
-/* ---------- garantia ---------- */
-.guar{border:1px solid var(--line);background:linear-gradient(150deg,var(--card),var(--surface));padding:clamp(30px,4.5vw,56px);position:relative}
-.guar::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:linear-gradient(180deg,var(--gold),transparent)}
-.guar h3{font-size:clamp(28px,3.6vw,40px);color:var(--gold);margin-bottom:18px}
-.guar .big{font-family:'Lora',serif;font-style:italic;font-size:clamp(19px,2.4vw,25px);color:var(--cream);line-height:1.5;margin-bottom:24px}
-.guar ol{list-style:none;counter-reset:g;margin-top:22px}
-.guar li{counter-increment:g;padding-left:42px;position:relative;margin-bottom:13px;color:var(--secondary);font-size:15px}
-.guar li::before{
-  content:counter(g);position:absolute;left:0;top:0;width:26px;height:26px;border:1px solid var(--gold);
-  color:var(--gold);font-family:'Bebas Neue',sans-serif;font-size:15px;display:flex;align-items:center;justify-content:center;
-}
-
-/* ---------- CTA ---------- */
-.cta{background:linear-gradient(135deg,#7B1E14 0%,var(--red) 55%,#8E2A1E 100%);text-align:center;position:relative;overflow:hidden}
-.cta::after{content:'';position:absolute;inset:0;opacity:.06;background-image:repeating-linear-gradient(45deg,#fff 0 1px,transparent 1px 15px)}
-.cta .wrap{position:relative;z-index:2}
-.cta h2{color:#fff;margin-bottom:16px}
-.cta p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 auto 32px}
-.cta .btn-primary{background:var(--cream);color:var(--bg)}
-.cta .btn-primary:hover{background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.3)}
-.cta .btn-sub{color:rgba(255,255,255,.68)}
-
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--line);padding:52px 0 40px;background:var(--surface)}
-.f-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:36px;flex-wrap:wrap}
-.f-logo{display:flex;align-items:center;gap:13px}
-.f-logo img{width:52px;height:52px}
-footer p,footer a{font-size:15px;color:var(--secondary);text-decoration:none;line-height:1.65}
-footer a:hover{color:var(--gold)}
-.f-links{display:flex;flex-direction:column;gap:8px}
-.f-bot{border-top:1px solid var(--line);margin-top:34px;padding-top:22px;font-size:13px;color:var(--secondary);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.f-bot a{font-size:13px}
-
-/* ---------- WhatsApp flutuante ---------- */
-.wa{
-  position:fixed;right:22px;bottom:22px;z-index:200;width:58px;height:58px;border-radius:50%;
-  background:#25D366;display:flex;align-items:center;justify-content:center;
-  box-shadow:0 6px 22px rgba(37,211,102,.4);transition:transform .28s,box-shadow .28s;
-}
-.wa:hover{transform:scale(1.09);box-shadow:0 8px 30px rgba(37,211,102,.58)}
-.wa svg{width:31px;height:31px;fill:#fff}
-.wa::after{
-  content:attr(data-tip);position:absolute;right:70px;top:50%;transform:translateY(-50%);
-  background:var(--card);border:1px solid var(--line);color:var(--cream);font-size:12px;
-  padding:8px 13px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s;
-}
-.wa:hover::after{opacity:1}
-
-/* ---------- i18n + reveal ---------- */
-[data-en]{display:none}
-html[lang="en"] [data-pt]{display:none}
-html[lang="en"] [data-en]{display:revert}
-.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-
-/* ---------- responsivo ---------- */
-@media(max-width:900px){
-  .hero-grid{grid-template-columns:1fr;gap:40px}
-  .g3,.g2,.tiers,.revs{grid-template-columns:1fr}
-  .nav-links{display:none}
-  .brand-txt{font-size:17px}
-  .brand img{width:38px;height:38px}
-  body{font-size:16px}
-  .hero-meta div{padding-right:18px;margin-right:18px}
-}
-@media(max-width:520px){
-  .hero-meta{display:grid;grid-template-columns:1fr 1fr}
-  .hero-meta div{border-right:0;padding:12px 0;margin:0}
-  .btn{width:100%}
-  .wa{right:16px;bottom:16px}
-}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
-
-
-/* ---------- homepage ---------- */
-.g4{grid-template-columns:repeat(4,1fr)}
-.course{text-decoration:none;display:block}
-.c-time{font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--gold);line-height:1;display:block;margin-bottom:10px}
-.course h3{margin-bottom:9px}
-.c-more{display:inline-block;margin-top:16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);border-bottom:1px solid rgba(212,168,67,.45);padding-bottom:2px}
-.course:hover .c-more{color:var(--gold)}
-.days{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
-.day-h{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:7px}
-.day-n{font-family:'Bebas Neue',sans-serif;font-size:29px;color:var(--cream);letter-spacing:.05em;line-height:1}
-.day-loc{font-size:13px;color:var(--secondary);letter-spacing:.04em;margin-bottom:17px;padding-bottom:14px;border-bottom:1px solid var(--line)}
-.slots{list-style:none}
-.slots li{display:flex;align-items:baseline;gap:14px;padding:6px 0;font-size:15px;color:var(--secondary)}
-.slots .t{font-family:'Bebas Neue',sans-serif;font-size:21px;color:var(--gold-light);min-width:64px;letter-spacing:.03em}
-.lvl{display:block;margin-top:15px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-.mini{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.8vw,20px)}
-.mini h3{font-size:20px}
-.mini p{font-size:14px}
-.faq details{border-bottom:1px solid var(--line);padding:21px 0}
-.faq details:first-of-type{border-top:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;font-family:'Lora',Georgia,serif;font-style:italic;font-size:20px;color:var(--cream);display:flex;justify-content:space-between;gap:20px;align-items:center}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:'+';font-family:'Bebas Neue',sans-serif;font-size:29px;color:var(--gold);line-height:1;transition:transform .3s;flex-shrink:0}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{margin-top:13px;color:var(--secondary);font-size:16px;max-width:72ch}
-.note{border-left:2px solid var(--gold);padding:6px 0 6px 22px;margin-top:clamp(26px,3vw,36px);color:var(--secondary);font-size:15px}
-.note b{color:var(--cream);font-weight:500}
-@media(max-width:1000px){.g4{grid-template-columns:1fr 1fr}.days{grid-template-columns:1fr 1fr}.mini{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.g4,.days,.mini{grid-template-columns:1fr}}
-
-/* ---------- preços em 4 colunas ---------- */
-.tiers.t4{grid-template-columns:repeat(4,1fr)}
-.tier .t-u b{color:var(--cream);font-weight:500}
-
-/* ---------- aula experimental ---------- */
-.trial{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(34px,5vw,72px);align-items:start}
-.rules{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
-.rules li{padding:15px 0 15px 26px;border-bottom:1px solid var(--line);position:relative;color:var(--secondary);font-size:15px}
-.rules li::before{content:'';position:absolute;left:2px;top:24px;width:9px;height:9px;border:1px solid var(--gold);transform:rotate(45deg)}
-.rules li b{color:var(--cream);font-weight:500}
-.rules li.alert::before{border-color:var(--red);background:var(--red)}
-.fcard{border:1px solid var(--line);background:linear-gradient(160deg,var(--card),var(--surface));padding:clamp(24px,3.4vw,40px);position:relative}
-.fcard::before{content:'';position:absolute;top:-1px;left:-1px;width:44px;height:44px;border-top:2px solid var(--gold);border-left:2px solid var(--gold)}
-.fld{margin-bottom:18px}
-.fld>label,.fld>.lab{display:block;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--secondary);margin-bottom:8px;font-weight:500}
-.f2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
-.fcard input[type=text],.fcard input[type=tel],.fcard input[type=email],.fcard select{
-  width:100%;background:var(--bg);border:1px solid rgba(212,168,67,.28);color:var(--cream);
-  font-family:'DM Sans',system-ui,sans-serif;font-size:16px;font-weight:400;padding:13px 14px;border-radius:0;
-  -webkit-appearance:none;appearance:none;transition:border-color .2s;
-}
-.fcard select{padding-right:40px;cursor:pointer;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23D4A843' stroke-width='1.6'/%3E%3C/svg%3E");
-  background-repeat:no-repeat;background-position:right 15px center}
-.fcard select:disabled{opacity:.5;cursor:not-allowed}
-.fcard option,.fcard optgroup{background:var(--card);color:var(--cream)}
-.fcard input:hover,.fcard select:hover{border-color:rgba(212,168,67,.5)}
-.fcard input:focus-visible,.fcard select:focus-visible,.fcard button:focus-visible,.chk input:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold)}
-.hint{margin:-6px 0 18px;padding:11px 14px;font-size:14px;line-height:1.5;border-left:2px solid var(--gold);background:rgba(212,168,67,.08);color:var(--cream)}
-.hint.warn{border-left-color:var(--red);background:rgba(192,57,43,.13)}
-.chk{display:flex;gap:11px;align-items:flex-start;font-size:14px;color:var(--secondary);line-height:1.5;margin:4px 0 22px;cursor:pointer}
-.chk input{width:18px;height:18px;margin-top:2px;accent-color:var(--gold);flex-shrink:0}
-.fcard .btn{width:100%}
-.fcard .btn[disabled]{opacity:.6;cursor:wait;transform:none}
-.full{border:1px solid rgba(192,57,43,.55);background:rgba(192,57,43,.12);padding:13px 15px;margin-bottom:20px;font-size:14px;color:var(--cream)}
-.fmsg{margin-top:16px;font-size:15px}
-.fmsg.err{color:#E8776A}
-.done{text-align:left}
-.done h3{font-size:34px;color:var(--gold);margin-bottom:12px}
-.done p{color:var(--secondary)}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-@media(max-width:1000px){.tiers.t4{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){.trial{grid-template-columns:1fr}}
-@media(max-width:520px){.tiers.t4,.f2{grid-template-columns:1fr}}
-
-/* ---------- escada de preços ---------- */
-.tier.past{opacity:.42}
-.tier.past .t-p{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:3px}
-
-/* ---------- horário por cidade ---------- */
-.city-jump{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:clamp(26px,3vw,36px)}
-.city-jump a{border:1px solid var(--line);padding:10px 18px;color:var(--cream);text-decoration:none;font-size:15px;transition:border-color .25s,color .25s}
-.city-jump a:hover{border-color:var(--gold);color:var(--gold)}
-.city-jump a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-.city{scroll-margin-top:calc(var(--nav-h) + 18px)}
-.card.city:hover{transform:none}
-.city-h{display:flex;justify-content:space-between;align-items:flex-end;gap:10px 20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:22px}
-.card .city-h h3{font-size:clamp(34px,4.2vw,48px);color:var(--gold);margin:0;line-height:.9}
-.city-h .day-loc{border:0;margin:0;padding:0}
-.cdays{display:grid;grid-template-columns:repeat(4,1fr);gap:22px clamp(18px,2.4vw,32px)}
-.cday .day-n,.city>.day-n{font-size:24px;display:block;margin-bottom:6px}
-.cday .where{font-size:13px;color:var(--secondary);margin-bottom:6px}
-.cday .lvl{margin-top:10px}
-.city-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px);margin-top:clamp(16px,2vw,24px)}
-@media(max-width:1000px){.cdays{grid-template-columns:1fr 1fr}.city-row{grid-template-columns:1fr}}
-@media(max-width:560px){.cdays{grid-template-columns:1fr}}
-
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&family=Lora:ital,wght@1,500&display=swap">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/idioma.js"></script>
 </head>
 <body>
+<header><div class="wrap">
+  <a class="home" href="/"><img src="/logo-asa.png" alt=""><span class="nm">Academia de Salsa do Algarve</span></a>
+  <nav>
+    <a href="#horario"><span data-pt>Horário</span><span data-en>Timetable</span></a>
+    <a href="/experimentar/" class="opt"><span data-pt>Experimentar</span><span data-en>Try a class</span></a>
+    <a href="#precos" class="opt"><span data-pt>Preços</span><span data-en>Prices</span></a>
+    <div class="lang"><button type="button" data-l="pt">PT</button><button type="button" data-l="en">EN</button></div>
+  </nav>
+</div></header>
 
-<nav class="nav">
-  <div class="wrap nav-in">
-    <a class="brand" href="https://algarvedance.com">
-      <img src="/logo-asa.png" alt="Academia de Salsa do Algarve" width="44" height="44">
-      <span class="brand-txt">Algarve Dance<small>Academia Salsa Algarve</small></span>
-    </a>
-    <div class="nav-links">
-      <a href="#horario"><span data-pt>Horário</span><span data-en>Timetable</span></a>
-      <a href="#experimentar"><span data-pt>Experimentar</span><span data-en>Try a class</span></a>
-      <a href="#cursos"><span data-pt>Cursos</span><span data-en>Courses</span></a>
-      <a href="#precos"><span data-pt>Preços</span><span data-en>Prices</span></a>
-      <a href="#eventos"><span data-pt>Eventos</span><span data-en>Events</span></a>
-    </div>
-    <div class="lang">
-      <button data-l="pt" class="on">PT</button><button data-l="en">EN</button>
-    </div>
+<main class="wrap">
+
+<section>
+  <p class="eyebrow"><span data-pt>Novas turmas · janeiro 2027</span><span data-en>New classes · January 2027</span></p>
+  <h1><span data-pt>Aprende a dançar no <b>Algarve</b>.</span><span data-en>Learn to dance in the <b>Algarve</b>.</span></h1>
+  <p class="lead"><span data-pt>Salsa, salsa cubana, bachata e kizomba. Quatro cidades, cinco noites por semana.</span><span data-en>Salsa, Cuban salsa, bachata and kizomba. Four towns, five nights a week.</span></p>
+  <p><span data-pt>Turmas do zero para quem nunca dançou e turmas de continuação para quem já anda nisto. Não precisas de par: trocamos de par em todas as aulas.</span><span data-en>Beginner classes for people who have never danced, and continuation classes for those already at it. No partner needed: we rotate partners every class.</span></p>
+  <div class="stats">
+    <div><b>4</b><span data-pt>cidades</span><span data-en>towns</span></div>
+    <div><b>12</b><span data-pt>por turma</span><span data-en>per class</span></div>
+    <div><b><span data-pt>6 jan</span><span data-en>6 Jan</span></b><span data-pt>aula aberta</span><span data-en>open class</span></div>
+    <div><b><span data-pt>13 jan</span><span data-en>13 Jan</span></b><span data-pt>início</span><span data-en>start</span></div>
   </div>
-</nav>
-
-<!-- ============================== HERO ============================== -->
-<header class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow"><span data-pt>Novas turmas · janeiro 2027</span><span data-en>New classes · January 2027</span></span>
-      <h1><span data-pt>Aprende a dançar</span><span data-en>Learn to dance</span><br><span class="accent"><span data-pt>no Algarve</span><span data-en>in the Algarve</span></span></h1>
-      <p class="hero-sub"><span data-pt>Salsa, salsa cubana, bachata e kizomba — quatro cidades, cinco noites por semana.</span><span data-en>Salsa, Cuban salsa, bachata and kizomba — four towns, five nights a week.</span></p>
-      <p class="lede"><span data-pt>Turmas do zero para quem nunca dançou, e turmas de continuação para quem já anda nisto. Não é preciso levar par: trocamos de par em todas as aulas.</span><span data-en>Beginner classes for people who have never danced, and continuation classes for those already at it. No partner needed: we rotate partners every class.</span></p>
-      <div class="hero-meta">
-        <div><div class="k">4</div><div class="v"><span data-pt>Cidades</span><span data-en>Towns</span></div></div>
-        <div><div class="k">12</div><div class="v"><span data-pt>Por turma</span><span data-en>Per class</span></div></div>
-        <div><div class="k">6 JAN</div><div class="v"><span data-pt>Aula aberta</span><span data-en>Open class</span></div></div>
-        <div><div class="k">13 JAN</div><div class="v"><span data-pt>Início</span><span data-en>Start</span></div></div>
-      </div>
-      <div class="btn-row">
-        <a class="btn btn-primary" data-cta="aula" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener"><span data-pt>Aula aberta grátis · 6 jan</span><span data-en>Free open class · 6 Jan</span></a>
-        <a class="btn btn-ghost" href="#horario"><span data-pt>Horário da tua cidade</span><span data-en>Timetable for your town</span></a>
-      </div>
-      <p class="btn-sub"><span data-pt>Sem par · sem experiência · sem inscrição</span><span data-en>No partner · no experience · no sign-up</span></p>
-    </div>
-
-    <aside class="hero-card">
-      <div class="hc-label"><span data-pt>Preço de fundador · até 29 nov</span><span data-en>Founder price · until 29 Nov</span></div>
-      <div class="hc-price">45<sup>€</sup></div>
-      <div class="hc-note"><span data-pt>1 curso · 8 aulas · 5,63 € por aula</span><span data-en>1 course · 8 classes · €5.63 per class</span></div>
-      <div class="hc-rule"></div>
-      <div class="hc-row hc-p"><span><span data-pt>1 curso</span><span data-en>1 course</span></span><b>45 €</b></div>
-      <div class="hc-row hc-p"><span><span data-pt>2 cursos</span><span data-en>2 courses</span></span><b>80 €</b></div>
-      <div class="hc-row hc-p"><span><span data-pt>3 cursos</span><span data-en>3 courses</span></span><b>99 €</b></div>
-      <div class="hc-row hc-p"><span><span data-pt>4 cursos</span><span data-en>4 courses</span></span><b>115 €</b></div>
-      <div class="hc-rule"></div>
-      <div class="hc-row hc-next"><span><span data-pt>A partir de 30 nov</span><span data-en>From 30 Nov</span></span><b>60 / 100 / 129 / 149 €</b></div>
-      <div class="hc-row hc-open"><span><span data-pt>Aula aberta · quarta, 6 jan</span><span data-en>Open class · Wed 6 Jan</span></span><b><span data-pt>Grátis</span><span data-en>Free</span></b></div>
-    </aside>
+  <div class="row">
+    <a class="btn red" data-cta="aula" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a."><span data-pt>Aula aberta grátis · 6 jan</span><span data-en>Free open class · 6 Jan</span></a>
+    <a class="btn ghost" href="#horario"><span data-pt>Horário da tua cidade</span><span data-en>Timetable for your town</span></a>
   </div>
-</header>
+  <p class="small"><span data-pt>Sem par · sem experiência · sem inscrição</span><span data-en>No partner · no experience · no sign-up</span></p>
+</section>
 
-<!-- ============================== HORÁRIO ============================== -->
-<section id="horario" style="background:var(--surface)">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow"><span data-pt>Quatro cidades</span><span data-en>Four towns</span></span>
-      <h2><span data-pt>Horário</span><span data-en>Timetable</span> <em><span data-pt>por cidade</span><span data-en>by town</span></em></h2>
-      <p class="lede"><span data-pt>Escolhe a tua cidade. Se não souberes que nível é o teu, diz-nos e nós dizemos-te o que encaixa.</span><span data-en>Pick your town. If you're not sure which level is yours, tell us and we'll tell you what fits.</span></p>
-    </div>
-    <nav class="city-jump rv" aria-label="Cidades">
-      <a href="#cidade-faro">Faro</a><a href="#cidade-tavira">Tavira</a><a href="#cidade-albufeira">Albufeira</a><a href="#cidade-armacao">Armação de Pêra</a>
-    </nav>
+<section id="horario">
+  <p class="eyebrow"><span data-pt>Quatro cidades</span><span data-en>Four towns</span></p>
+  <h2><span data-pt>Horário por cidade</span><span data-en>Timetable by town</span></h2>
+  <p class="muted"><span data-pt>Abre a tua cidade. Se não sabes que nível é o teu, pergunta-nos e dizemos-te o que encaixa.</span><span data-en>Open your town. If you're not sure which level is yours, ask us and we'll tell you what fits.</span></p>
 
-    <article class="card city rv" id="cidade-faro">
-      <div class="city-h"><h3>Faro</h3><p class="day-loc"><a class="maps-link" href="https://maps.app.goo.gl/cuMMnvWRXoM7wYv56" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Casa do Povo da Conceição</a></p></div>
-      <div class="cdays">
-        <div class="cday">
-          <span class="day-n"><span data-pt>Terça</span><span data-en>Tuesday</span></span>
-          <ul class="slots">
-            <li><span class="t">20h00</span><span><span data-pt>Kizomba</span><span data-en>Kizomba</span></span></li>
-            <li><span class="t">20h45</span><span><span data-pt>Bachata</span><span data-en>Bachata</span></span></li>
-            <li><span class="t">21h30</span><span><span data-pt>Salsa</span><span data-en>Salsa</span></span></li>
-          </ul>
-          <span class="lvl"><span data-pt>Nível intermédio</span><span data-en>Intermediate level</span></span>
-        </div>
-        <div class="cday">
-          <span class="day-n"><span data-pt>Quarta</span><span data-en>Wednesday</span></span>
-          <ul class="slots">
-            <li><span class="t">19h00</span><span><span data-pt>Kizomba</span><span data-en>Kizomba</span></span></li>
-            <li><span class="t">19h45</span><span><span data-pt>Bachata</span><span data-en>Bachata</span></span></li>
-            <li><span class="t">20h30</span><span><span data-pt>Salsa em Linha</span><span data-en>Linear Salsa</span></span></li>
-            <li><span class="t">21h15</span><span><span data-pt>Salsa Cubana</span><span data-en>Cuban Salsa</span></span></li>
-          </ul>
-          <span class="lvl"><span data-pt>Turmas do zero · novas a 13 jan</span><span data-en>Absolute beginners · new from 13 Jan</span></span>
-        </div>
-        <div class="cday">
-          <span class="day-n"><span data-pt>Sexta</span><span data-en>Friday</span></span>
-          <ul class="slots">
-            <li><span class="t">19h00</span><span><span data-pt>Kizomba</span><span data-en>Kizomba</span></span></li>
-            <li><span class="t">19h45</span><span><span data-pt>Bachata</span><span data-en>Bachata</span></span></li>
-            <li><span class="t">20h30</span><span><span data-pt>Salsa</span><span data-en>Salsa</span></span></li>
-          </ul>
-          <span class="lvl"><span data-pt>Nível intermédio</span><span data-en>Intermediate level</span></span>
-        </div>
-        <div class="cday">
-          <span class="day-n"><span data-pt>Sexta · social</span><span data-en>Friday · social</span></span>
-          <p class="where">Castelo Bar</p>
-          <ul class="slots">
-            <li><span class="t">22h30</span><span><span data-pt>Dança social · entrada livre</span><span data-en>Social dancing · free entry</span></span></li>
-          </ul>
-          <span class="lvl"><span data-pt>Aberto a toda a gente</span><span data-en>Open to everyone</span></span>
-        </div>
-      </div>
-    </article>
+  <details class="st" id="cidade-faro"><summary>Faro<small><span data-pt>terça · quarta · sexta</span><span data-en>Tue · Wed · Fri</span></small></summary><div class="city">
+    <p class="where"><a href="https://maps.app.goo.gl/cuMMnvWRXoM7wYv56">Casa do Povo da Conceição</a></p>
+    <div class="day"><h4><span data-pt>Quarta</span><span data-en>Wednesday</span><em><span data-pt>turmas do zero · novas a 13 jan</span><span data-en>absolute beginners · new from 13 Jan</span></em></h4>
+      <div class="slot"><b>19h00</b><span>Kizomba</span></div><div class="slot"><b>19h45</b><span>Bachata</span></div><div class="slot"><b>20h30</b><span data-pt>Salsa em linha</span><span data-en>Linear salsa</span></div><div class="slot"><b>21h15</b><span data-pt>Salsa cubana</span><span data-en>Cuban salsa</span></div></div>
+    <div class="day"><h4><span data-pt>Terça</span><span data-en>Tuesday</span><em><span data-pt>intermédio</span><span data-en>intermediate</span></em></h4>
+      <div class="slot"><b>20h00</b><span>Kizomba</span></div><div class="slot"><b>20h45</b><span>Bachata</span></div><div class="slot"><b>21h30</b><span>Salsa</span></div></div>
+    <div class="day"><h4><span data-pt>Sexta</span><span data-en>Friday</span><em><span data-pt>intermédio</span><span data-en>intermediate</span></em></h4>
+      <div class="slot"><b>19h00</b><span>Kizomba</span></div><div class="slot"><b>19h45</b><span>Bachata</span></div><div class="slot"><b>20h30</b><span>Salsa</span></div></div>
+    <div class="day"><h4><span data-pt>Sexta · social</span><span data-en>Friday · social</span><em><span data-pt>aberto a toda a gente</span><span data-en>open to everyone</span></em></h4>
+      <div class="slot"><b>22h30</b><span data-pt>Castelo Bar · dança social, entrada livre</span><span data-en>Castelo Bar · social dancing, free entry</span></div></div>
+  </div></details>
 
-    <div class="city-row">
-      <article class="card city rv" id="cidade-tavira">
-        <div class="city-h"><h3>Tavira</h3><p class="day-loc"><a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=Gin%C3%A1sio+Clube+de+Tavira" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Ginásio Clube de Tavira</a></p></div>
-        <span class="day-n"><span data-pt>Terça</span><span data-en>Tuesday</span></span>
-        <ul class="slots">
-            <li><span class="t">18h00</span><span><span data-pt>Salsa</span><span data-en>Salsa</span></span></li>
-          </ul>
-        <span class="lvl"><span data-pt>Iniciados e intermédios</span><span data-en>Beginner &amp; intermediate</span></span>
-      </article>
-      <article class="card city rv" id="cidade-albufeira">
-        <div class="city-h"><h3>Albufeira</h3><p class="day-loc"><a class="maps-link" href="https://maps.app.goo.gl/Kj6Zz98ZXqm7rWWb9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Areias de São João</a></p></div>
-        <span class="day-n"><span data-pt>Quinta</span><span data-en>Thursday</span></span>
-        <ul class="slots">
-            <li><span class="t">19h00</span><span><span data-pt>Kizomba</span><span data-en>Kizomba</span></span></li>
-            <li><span class="t">19h45</span><span><span data-pt>Bachata</span><span data-en>Bachata</span></span></li>
-            <li><span class="t">20h30</span><span><span data-pt>Salsa</span><span data-en>Salsa</span></span></li>
-          </ul>
-        <span class="lvl"><span data-pt>Iniciados e intermédios</span><span data-en>Beginner &amp; intermediate</span></span>
-      </article>
-      <article class="card city rv" id="cidade-armacao">
-        <div class="city-h"><h3>Armação de Pêra</h3><p class="day-loc"><a class="maps-link" href="https://maps.app.goo.gl/tza3MSj9pc4MQrAYA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Lost Cocktail Bar</a></p></div>
-        <span class="day-n"><span data-pt>Segunda</span><span data-en>Monday</span></span>
-        <ul class="slots">
-            <li><span class="t">19h30</span><span><span data-pt>Kizomba</span><span data-en>Kizomba</span></span></li>
-            <li><span class="t">20h15</span><span><span data-pt>Bachata</span><span data-en>Bachata</span></span></li>
-            <li><span class="t">21h00</span><span><span data-pt>Salsa</span><span data-en>Salsa</span></span></li>
-          </ul>
-        <span class="lvl"><span data-pt>Iniciados e intermédios</span><span data-en>Beginner &amp; intermediate</span></span>
-      </article>
-    </div>
-    <p class="note rv"><span data-pt>Em Faro, as <b>quartas</b> são as turmas de iniciação. As <b>terças e sextas</b> são nível intermédio de Kizomba, Bachata e Salsa, para quem já dança. Em Tavira, Albufeira e Armação de Pêra há grupo de iniciados e de intermédios à mesma hora.</span><span data-en>In Faro, <b>Wednesdays</b> are the beginner classes. <b>Tuesdays and Fridays</b> are intermediate Kizomba, Bachata and Salsa, for people who already dance. In Tavira, Albufeira and Armação de Pêra there are beginner and intermediate groups at the same time.</span></p>
+  <details class="st" id="cidade-tavira"><summary>Tavira<small><span data-pt>terça</span><span data-en>Tue</span></small></summary><div class="city">
+    <p class="where"><a href="https://www.google.com/maps/search/?api=1&amp;query=Gin%C3%A1sio+Clube+de+Tavira">Ginásio Clube de Tavira</a></p>
+    <div class="day"><h4><span data-pt>Terça</span><span data-en>Tuesday</span><em><span data-pt>iniciados e intermédios</span><span data-en>beginner &amp; intermediate</span></em></h4>
+      <div class="slot"><b>18h00</b><span>Salsa</span></div></div>
+  </div></details>
+
+  <details class="st" id="cidade-albufeira"><summary>Albufeira<small><span data-pt>quinta</span><span data-en>Thu</span></small></summary><div class="city">
+    <p class="where"><a href="https://maps.app.goo.gl/Kj6Zz98ZXqm7rWWb9">Clube Areias de S. João</a></p>
+    <div class="day"><h4><span data-pt>Quinta</span><span data-en>Thursday</span><em><span data-pt>iniciados e intermédios</span><span data-en>beginner &amp; intermediate</span></em></h4>
+      <div class="slot"><b>19h00</b><span>Kizomba</span></div><div class="slot"><b>19h45</b><span>Bachata</span></div><div class="slot"><b>20h30</b><span>Salsa</span></div></div>
+  </div></details>
+
+  <details class="st" id="cidade-armacao"><summary><span data-pt>Armação de Pêra</span><span data-en>Armação de Pêra</span><small><span data-pt>segunda</span><span data-en>Mon</span></small></summary><div class="city">
+    <p class="where"><a href="https://maps.app.goo.gl/tza3MSj9pc4MQrAYA">Lost Cocktail Bar</a></p>
+    <div class="day"><h4><span data-pt>Segunda</span><span data-en>Monday</span><em><span data-pt>iniciados e intermédios</span><span data-en>beginner &amp; intermediate</span></em></h4>
+      <div class="slot"><b>19h30</b><span>Kizomba</span></div><div class="slot"><b>20h15</b><span>Bachata</span></div><div class="slot"><b>21h00</b><span>Salsa</span></div></div>
+  </div></details>
+
+  <p class="muted" style="font-size:15px"><span data-pt>Em Faro, as quartas são as turmas de iniciação; terças e sextas são nível intermédio. Em Tavira, Albufeira e Armação de Pêra há grupo de iniciados e de intermédios à mesma hora.</span><span data-en>In Faro, Wednesdays are the beginner classes; Tuesdays and Fridays are intermediate. In Tavira, Albufeira and Armação de Pêra there are beginner and intermediate groups at the same time.</span></p>
+
+  <a class="card dark" href="/experimentar/">
+    <h3><span data-pt>Já danças? Experimenta uma aula</span><span data-en>Already dance? Try a class</span></h3>
+    <p><span data-pt>Aula experimental grátis numa turma normal. Só 3 por mês e só com marcação.</span><span data-en>Free trial class in a regular group. Only 3 a month, booking required.</span></p>
+    <span class="more"><span data-pt>Pedir aula experimental →</span><span data-en>Request a trial class →</span></span>
+  </a>
+</section>
+
+<section id="cursos">
+  <p class="eyebrow"><span data-pt>Novas turmas do zero · janeiro 2027</span><span data-en>New beginner classes · January 2027</span></p>
+  <h2><span data-pt>Começar do <b>zero</b></span><span data-en>Starting from <b>zero</b></span></h2>
+  <p><span data-pt>Quatro cursos de iniciação na mesma noite, na Casa do Povo da Conceição, em Faro. Cada aula tem 45 minutos: fazes um curso, dois, três ou os quatro sem saíres da sala.</span><span data-en>Four beginner courses on the same night, at Casa do Povo da Conceição in Faro. Each class is 45 minutes: take one course, two, three or all four without leaving the room.</span></p>
+  <a class="card" href="https://kizomba.algarvedance.com"><h3><small>19h00</small>Kizomba</h3><p><span data-pt>Outra música, outro abraço, outro andar. Lenta e próxima.</span><span data-en>Another music, another embrace, another walk. Slow and close.</span></p><span class="more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span></a>
+  <a class="card" href="https://bachata.algarvedance.com"><h3><small>19h45</small>Bachata</h3><p><span data-pt>A dança mais fácil de começar e a que mais se dança nos sociais.</span><span data-en>The easiest dance to start with and the most danced at socials.</span></p><span class="more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span></a>
+  <a class="card" href="https://salsa.algarvedance.com"><h3><small>20h30</small><span data-pt>Salsa em linha</span><span data-en>Linear salsa</span></h3><p><span data-pt>A salsa dançada numa linha, frente a frente com o par. Ritmo, voltas e uma base que serve em qualquer social.</span><span data-en>Salsa danced on a line, face to face with your partner. Rhythm, turns and a base that works at any social.</span></p><span class="more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span></a>
+  <a class="card" href="https://roda-casino.algarvedance.com"><h3><small>21h15</small><span data-pt>Salsa cubana</span><span data-en>Cuban salsa</span></h3><p><span data-pt>A salsa como se dança em Cuba: em par, circular, com mais movimento de corpo e raiz afro-cubana.</span><span data-en>Salsa the way it's danced in Cuba: in pairs, circular, with more body movement and Afro-Cuban roots.</span></p><span class="more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span></a>
+  <p class="muted"><span data-pt>Começa a 13 de janeiro de 2027. Cada curso são 8 aulas, uma por semana, em turmas de 12 pessoas no máximo.</span><span data-en>Starts 13 January 2027. Each course is 8 classes, one a week, in groups of 12 people at most.</span></p>
+</section>
+
+<section>
+  <p class="eyebrow"><span data-pt>Grátis · sem inscrição</span><span data-en>Free · no sign-up</span></p>
+  <h2><span data-pt>Quarta, <b>6 de janeiro</b></span><span data-en>Wednesday, <b>6 January</b></span></h2>
+  <p class="lead"><span data-pt>Vens, danças, e só depois decides.</span><span data-en>Come, dance, and only then decide.</span></p>
+  <p><span data-pt>Os quatro horários estão abertos: 19h kizomba, 19h45 bachata, 20h30 salsa em linha, 21h15 salsa cubana. Não precisas de par nem de saber nada. Leva sapatos de sola lisa e água.</span><span data-en>All four slots are open: 7pm kizomba, 7.45pm bachata, 8.30pm linear salsa, 9.15pm Cuban salsa. No partner or experience needed. Bring smooth-soled shoes and water.</span></p>
+  <div class="row">
+    <a class="btn red" data-cta="aula" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a."><span data-pt>Guardar o meu lugar</span><span data-en>Save my place</span></a>
+    <a class="btn ghost" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a."><span data-pt>Falar no WhatsApp</span><span data-en>Chat on WhatsApp</span></a>
   </div>
 </section>
 
-<!-- ============================== AULA EXPERIMENTAL ============================== -->
-<section id="experimentar">
-  <div class="wrap trial">
-    <div class="rv">
-      <span class="eyebrow"><span data-pt>Aula experimental grátis</span><span data-en>Free trial class</span></span>
-      <h2><span data-pt>Experimenta</span><span data-en>Try</span> <em><span data-pt>uma aula</span><span data-en>a class</span></em></h2>
-      <p class="lede"><span data-pt>Escolhe a cidade e a aula que te interessa. Respondemos por WhatsApp ou email para combinar o dia.</span><span data-en>Pick the town and the class you're interested in. We'll reply by WhatsApp or email to set the day.</span></p>
-      <ul class="rules">
-        <li><b><span data-pt>Grátis e sem compromisso.</span><span data-en>Free, no strings attached.</span></b> <span data-pt>Vens a uma aula normal da turma e só depois decides.</span><span data-en>You join a regular class and only then decide.</span></li>
-        <li><b><span data-pt>Só 3 por mês.</span><span data-en>Only 3 a month.</span></b> <span data-pt>Aceitamos 3 aulas experimentais por mês, para não desequilibrar as turmas. Se o mês já estiver cheio, marcamos para o seguinte.</span><span data-en>We take 3 trial classes a month so the groups stay balanced. If this month is full, we'll book you for the next one.</span></li>
-        <li class="alert"><b><span data-pt>Nível intermédio exige experiência.</span><span data-en>Intermediate needs experience.</span></b> <span data-pt>As turmas intermédias são para quem já dança essa dança. Se nunca dançaste, começa pelas turmas do zero.</span><span data-en>Intermediate groups are for people who already dance that style. If you've never danced, start with the beginner classes.</span></li>
-        <li><b><span data-pt>Nunca dançaste?</span><span data-en>Never danced?</span></b> <span data-pt>Para as turmas do zero de quarta em Faro não precisas de marcar: a aula aberta de 6 de janeiro é grátis para toda a gente.</span><span data-en>No booking needed for the Wednesday beginner classes in Faro: the open class on 6 January is free for everyone.</span></li>
-      </ul>
-    </div>
-
-    <div class="fcard rv">
-      <form id="trial-form" name="aula-experimental" method="POST" action="/obrigado/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-        <input type="hidden" name="form-name" value="aula-experimental">
-        <input type="hidden" name="lista_espera" value="nao">
-        <input type="hidden" name="idioma" value="pt">
-        <input type="hidden" name="origem" value="site-home">
-        <input type="hidden" name="utm_source" value="">
-        <input type="hidden" name="utm_campaign" value="">
-        <p class="hp"><label>Não preencher <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-
-        <div class="full" id="t-full" hidden><span data-pt>As 3 aulas experimentais deste mês já estão marcadas. Deixa o teu pedido e marcamos para o próximo mês.</span><span data-en>This month's 3 trial classes are already booked. Leave your request and we'll book you for next month.</span></div>
-
-        <div class="fld">
-          <label for="t-nome"><span data-pt>Nome</span><span data-en>Name</span></label>
-          <input type="text" id="t-nome" name="nome" autocomplete="name" required>
-        </div>
-        <div class="f2">
-          <div class="fld">
-            <label for="t-cidade"><span data-pt>Cidade</span><span data-en>Town</span></label>
-            <select id="t-cidade" name="cidade" required>
-              <option value="">—</option>
-              <option value="Faro">Faro</option>
-              <option value="Tavira">Tavira</option>
-              <option value="Albufeira">Albufeira</option>
-              <option value="Armação de Pêra">Armação de Pêra</option>
-            </select>
-          </div>
-          <div class="fld">
-            <label for="t-exp"><span data-pt>Experiência nesta dança</span><span data-en>Experience in this dance</span></label>
-            <select id="t-exp" name="experiencia" required>
-              <option value="">—</option>
-              <option value="Nunca dancei">Nunca dancei</option>
-              <option value="Menos de 1 ano">Menos de 1 ano</option>
-              <option value="Mais de 1 ano">Mais de 1 ano</option>
-            </select>
-          </div>
-        </div>
-        <div class="fld">
-          <label for="t-aula"><span data-pt>Aula</span><span data-en>Class</span></label>
-          <select id="t-aula" name="aula" required>
-            <option value="">—</option>
-              <optgroup label="Faro">
-                <option>Faro · Terça 20h00 · Kizomba · Intermédio</option>
-                <option>Faro · Terça 20h45 · Bachata · Intermédio</option>
-                <option>Faro · Terça 21h30 · Salsa · Intermédio</option>
-                <option>Faro · Sexta 19h00 · Kizomba · Intermédio</option>
-                <option>Faro · Sexta 19h45 · Bachata · Intermédio</option>
-                <option>Faro · Sexta 20h30 · Salsa · Intermédio</option>
-              </optgroup>
-              <optgroup label="Tavira">
-                <option>Tavira · Terça 18h00 · Salsa · Iniciados e intermédios</option>
-              </optgroup>
-              <optgroup label="Albufeira">
-                <option>Albufeira · Quinta 19h00 · Kizomba · Iniciados e intermédios</option>
-                <option>Albufeira · Quinta 19h45 · Bachata · Iniciados e intermédios</option>
-                <option>Albufeira · Quinta 20h30 · Salsa · Iniciados e intermédios</option>
-              </optgroup>
-              <optgroup label="Armação de Pêra">
-                <option>Armação de Pêra · Segunda 19h30 · Kizomba · Iniciados e intermédios</option>
-                <option>Armação de Pêra · Segunda 20h15 · Bachata · Iniciados e intermédios</option>
-                <option>Armação de Pêra · Segunda 21h00 · Salsa · Iniciados e intermédios</option>
-              </optgroup>
-          </select>
-        </div>
-        <p class="hint" id="t-hint" role="status" hidden></p>
-        <div class="f2">
-          <div class="fld">
-            <label for="t-tel"><span data-pt>Telemóvel</span><span data-en>Phone</span></label>
-            <input type="tel" id="t-tel" name="telefone" autocomplete="tel" inputmode="tel" required>
-          </div>
-          <div class="fld">
-            <label for="t-email">Email</label>
-            <input type="email" id="t-email" name="email" autocomplete="email" required>
-          </div>
-        </div>
-        <label class="chk"><input type="checkbox" name="consentimento" value="sim" required> <span><span data-pt>Aceito ser contactado pela Academia de Salsa do Algarve sobre esta aula.</span><span data-en>I agree to be contacted by Academia de Salsa do Algarve about this class.</span></span></label>
-        <button class="btn btn-primary" type="submit" id="t-btn"><span data-pt>Pedir aula experimental</span><span data-en>Request my trial class</span></button>
-        <p class="fmsg" id="t-msg" role="alert" hidden></p>
-      </form>
-      <div class="done" id="t-done" hidden tabindex="-1">
-        <h3><span data-pt>Pedido enviado</span><span data-en>Request sent</span></h3>
-        <p><span data-pt>Vamos responder-te por WhatsApp ou email para combinar o dia da tua aula experimental.</span><span data-en>We'll reply by WhatsApp or email to set the day of your trial class.</span></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================== CURSOS ============================== -->
-<section id="cursos" style="background:var(--surface)">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow"><span data-pt>Novas turmas do zero · janeiro 2027</span><span data-en>New beginner classes · January 2027</span></span>
-      <h2><span data-pt>Começar</span><span data-en>Starting</span> <em><span data-pt>do zero</span><span data-en>from zero</span></em></h2>
-      <p class="lede"><span data-pt>Quatro cursos de iniciação, todos na mesma noite, na Casa do Povo da Conceição em Faro. Cada aula tem 45 minutos — podes fazer um curso, dois, três ou os quatro sem saíres da sala.</span><span data-en>Four beginner courses, all on the same night, at Casa do Povo da Conceição in Faro. Each class is 45 minutes — take one course, two, three or all four without leaving the room.</span></p>
-    </div>
-    <div class="grid g4">
-      <a class="card course rv" href="https://kizomba.algarvedance.com">
-        <span class="c-time">19h00</span>
-        <h3><span data-pt>Kizomba</span><span data-en>Kizomba</span></h3>
-        <p><span data-pt>Outra música, outro abraço, outro andar. Lenta e próxima.</span><span data-en>Another music, another embrace, another walk. Slow and close.</span></p>
-        <span class="c-more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span>
-      </a>
-      <a class="card course rv" href="https://bachata.algarvedance.com">
-        <span class="c-time">19h45</span>
-        <h3><span data-pt>Bachata</span><span data-en>Bachata</span></h3>
-        <p><span data-pt>A dança mais fácil de começar e a que mais se dança nos socials.</span><span data-en>The easiest dance to start with, and the one you'll dance most at socials.</span></p>
-        <span class="c-more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span>
-      </a>
-      <a class="card course rv" href="https://salsa.algarvedance.com">
-        <span class="c-time">20h30</span>
-        <h3><span data-pt>Salsa em Linha</span><span data-en>Linear Salsa</span></h3>
-        <p><span data-pt>A salsa dançada numa linha, frente a frente com o par. Ritmo, giros e uma base que serve em qualquer social.</span><span data-en>Salsa danced along a line, facing your partner. Rhythm, turns and a foundation that works at any social.</span></p>
-        <span class="c-more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span>
-      </a>
-      <a class="card course rv" href="https://roda-casino.algarvedance.com">
-        <span class="c-time">21h15</span>
-        <h3><span data-pt>Salsa Cubana</span><span data-en>Cuban Salsa</span></h3>
-        <p><span data-pt>A salsa como se dança em Cuba: em par, circular, com mais movimento de corpo e raiz afro-cubana.</span><span data-en>Salsa the way it’s danced in Cuba: with a partner, circular, more body movement and Afro-Cuban roots.</span></p>
-        <span class="c-more"><span data-pt>Ver o curso →</span><span data-en>See the course →</span></span>
-      </a>
-    </div>
-    <p class="note rv"><b><span data-pt>Começa a 13 de janeiro de 2027.</span><span data-en>Starts 13 January 2027.</span></b> <span data-pt>Cada curso são 8 aulas, uma por semana. Antes disso, a 6 de janeiro, há aula aberta grátis nos quatro horários — vens, experimentas e só depois decides.</span><span data-en>Each course is 8 classes, one a week. Before that, on 6 January, there's a free open class in all four slots — come, try it, and only then decide.</span></p>
-  </div>
-</section>
-
-<!-- ============================== AULA ABERTA ============================== -->
-<section class="cta">
-  <div class="wrap rv">
-    <span class="eyebrow" style="color:rgba(255,255,255,.85)"><span data-pt>Grátis · sem inscrição</span><span data-en>Free · no sign-up</span></span>
-    <h2 style="color:#fff"><span data-pt>Quarta, 6 de janeiro</span><span data-en>Wednesday, 6 January</span></h2>
-    <p class="big" style="color:rgba(255,255,255,.93);max-width:60ch;margin-left:auto;margin-right:auto"><span data-pt>Vens, danças, e só depois decides.</span><span data-en>You come, you dance, and only then you decide.</span></p>
-    <p style="color:rgba(255,255,255,.86);max-width:62ch;margin:0 auto 30px"><span data-pt>Os quatro horários estão abertos: 19h Kizomba, 19h45 Bachata, 20h30 Salsa em Linha, 21h15 Salsa Cubana. Não é preciso levar par nem saber nada. Leva sapatos com sola lisa e água.</span><span data-en>All four slots are open: 7pm Kizomba, 7:45pm Bachata, 8:30pm Linear Salsa, 9:15pm Cuban Salsa. No partner needed, no experience needed. Bring smooth-soled shoes and water.</span></p>
-    <div class="btn-row" style="justify-content:center">
-      <a class="btn" style="background:#fff;color:var(--red)" data-cta="aula" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener"><span data-pt>Guardar o meu lugar</span><span data-en>Save my place</span></a>
-      <a class="btn" style="border-color:rgba(255,255,255,.45);color:#fff" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener"><span data-pt>Falar no WhatsApp</span><span data-en>Chat on WhatsApp</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================== PREÇOS ============================== -->
 <section id="precos">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow"><span data-pt>Cursos de quarta · janeiro 2027</span><span data-en>Wednesday courses · January 2027</span></span>
-      <h2><span data-pt>Preços</span><span data-en>Prices</span> <em><span data-pt>claros</span><span data-en>made clear</span></em></h2>
-      <p class="lede"><span data-pt>O preço sobe em duas datas fixas e não volta atrás. O escalão em vigor está destacado.</span><span data-en>The price goes up on two fixed dates and never comes back down. The tier in force is highlighted.</span></p>
-    </div>
-    <div class="tiers">
-      <div class="tier rv">
-        <div class="t-n"><span data-pt>Fundadores</span><span data-en>Founder</span></div>
-        <div class="t-p">45<sup>€</sup></div>
-        <div class="t-u"><span data-pt>até 29 nov</span><span data-en>until 29 Nov</span></div>
-        <div class="hc-rule"></div>
-        <div class="hc-row"><span><span data-pt>2 cursos</span><span data-en>2 courses</span></span><b>80 €</b></div>
-        <div class="hc-row"><span><span data-pt>3 cursos</span><span data-en>3 courses</span></span><b>99 €</b></div>
-        <div class="hc-row"><span><span data-pt>4 cursos</span><span data-en>4 courses</span></span><b>115 €</b></div>
-      </div>
-      <div class="tier rv">
-        <div class="t-n"><span data-pt>Normal</span><span data-en>Standard</span></div>
-        <div class="t-p">60<sup>€</sup></div>
-        <div class="t-u"><span data-pt>30 nov – 6 jan</span><span data-en>30 Nov – 6 Jan</span></div>
-        <div class="hc-rule"></div>
-        <div class="hc-row"><span><span data-pt>2 cursos</span><span data-en>2 courses</span></span><b>100 €</b></div>
-        <div class="hc-row"><span><span data-pt>3 cursos</span><span data-en>3 courses</span></span><b>129 €</b></div>
-        <div class="hc-row"><span><span data-pt>4 cursos</span><span data-en>4 courses</span></span><b>149 €</b></div>
-      </div>
-      <div class="tier rv">
-        <div class="t-n"><span data-pt>Última hora</span><span data-en>Last minute</span></div>
-        <div class="t-p">70<sup>€</sup></div>
-        <div class="t-u"><span data-pt>7 – 12 jan</span><span data-en>7 – 12 Jan</span></div>
-        <div class="hc-rule"></div>
-        <div class="hc-row"><span><span data-pt>2 cursos</span><span data-en>2 courses</span></span><b>115 €</b></div>
-        <div class="hc-row"><span><span data-pt>3 cursos</span><span data-en>3 courses</span></span><b>149 €</b></div>
-        <div class="hc-row"><span><span data-pt>4 cursos</span><span data-en>4 courses</span></span><b>174 €</b></div>
-      </div>
-    </div>
-    </div>
-    <p class="note rv"><span data-pt>Cada curso são 8 aulas de 45 minutos, de 13 de janeiro em diante, em turmas de 12 pessoas no máximo. A noite da aula aberta, 6 de janeiro, ainda conta como preço normal.</span><span data-en>Each course is 8 classes of 45 minutes, from 13 January onwards, in groups of 12 at most. The open class night, 6 January, still counts as standard price.</span></p>
+  <p class="eyebrow"><span data-pt>Cursos de quarta · janeiro 2027</span><span data-en>Wednesday courses · January 2027</span></p>
+  <h2><span data-pt>Preços <b>claros</b></span><span data-en>Clear <b>prices</b></span></h2>
+  <p class="muted"><span data-pt>O preço sobe em duas datas fixas e não volta atrás.</span><span data-en>The price goes up on two fixed dates and never comes back down.</span></p>
+  <div class="tiers" id="tiers">
+    <div class="tier" data-fim="2026-12-20"><div class="top"><h3><span data-pt>Fundador</span><span data-en>Founder</span></h3><span class="when"><span data-pt>2 – 20 dez</span><span data-en>2 – 20 Dec</span></span></div><div class="price">45<small> €</small></div><ul><li><span data-pt>2 cursos</span><span data-en>2 courses</span> 80 €</li><li><span data-pt>3 cursos</span><span data-en>3 courses</span> 99 €</li><li><span data-pt>4 cursos</span><span data-en>4 courses</span> 115 €</li></ul></div>
+    <div class="tier" data-fim="2027-01-06"><div class="top"><h3>Normal</h3><span class="when"><span data-pt>21 dez – 6 jan</span><span data-en>21 Dec – 6 Jan</span></span></div><div class="price">60<small> €</small></div><ul><li><span data-pt>2 cursos</span><span data-en>2 courses</span> 100 €</li><li><span data-pt>3 cursos</span><span data-en>3 courses</span> 129 €</li><li><span data-pt>4 cursos</span><span data-en>4 courses</span> 149 €</li></ul></div>
+    <div class="tier" data-fim="2027-01-12"><div class="top"><h3><span data-pt>Última hora</span><span data-en>Last minute</span></h3><span class="when"><span data-pt>7 – 12 jan</span><span data-en>7 – 12 Jan</span></span></div><div class="price">70<small> €</small></div><ul><li><span data-pt>2 cursos</span><span data-en>2 courses</span> 115 €</li><li><span data-pt>3 cursos</span><span data-en>3 courses</span> 149 €</li><li><span data-pt>4 cursos</span><span data-en>4 courses</span> 174 €</li></ul></div>
+  </div>
+  <p class="muted" style="font-size:15px"><span data-pt>Preço por 1 curso de 8 aulas de 45 minutos. A aula aberta de 6 de janeiro ainda conta como preço normal.</span><span data-en>Price for 1 course of 8 classes of 45 minutes. The open class night, 6 January, still counts as normal price.</span></p>
+  <div class="card"><h3><span data-pt>Garantia Primeira Música</span><span data-en>First Song Guarantee</span></h3><p><span data-pt>Ao fim de 4 aulas, se não conseguires dançar uma música inteira com um par que não conheces, devolvemos 100% do valor. Sem discussão.</span><span data-en>After 4 classes, if you can't dance a whole song with a partner you've never met, we refund 100%. No questions asked.</span></p></div>
+  <div class="row"><a class="btn red" data-cta="inscricao" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a."><span data-pt>Inscrever-me</span><span data-en>Sign me up</span></a></div>
 
-    <div class="guar rv" style="margin-top:clamp(34px,4.5vw,56px)">
-      <h3><span data-pt>Garantia Primeira Música</span><span data-en>First Song Guarantee</span></h3>
-      <p class="big"><span data-pt>Ao fim de 4 aulas, se não conseguires dançar uma música inteira com um par que não conheces, devolvemos 100% do valor. Sem discussão.</span><span data-en>After 4 classes, if you can't dance a whole song with a partner you've never met, we refund 100%. No argument.</span></p>
-      <div class="btn-row">
-        <a class="btn btn-primary" data-cta="inscricao" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener"><span data-pt>Inscrever-me</span><span data-en>Sign me up</span></a>
-      </div>
-    </div>
+  <h2 style="margin-top:36px"><span data-pt>Aulas por <b>mensalidade</b></span><span data-en>Monthly <b>classes</b></span></h2>
+  <p><span data-pt>Aulas semanais em Faro, Tavira, Albufeira e Armação de Pêra.</span><span data-en>Weekly classes in Faro, Tavira, Albufeira and Armação de Pêra.</span></p>
+  <table class="pr">
+    <tr><td><span data-pt>1 aula por semana</span><span data-en>1 class a week</span></td><td><span data-pt>25 €/mês</span><span data-en>€25/month</span></td></tr>
+    <tr><td><span data-pt>2 aulas por semana</span><span data-en>2 classes a week</span></td><td><span data-pt>40 €/mês</span><span data-en>€40/month</span></td></tr>
+    <tr><td><span data-pt>3 aulas por semana</span><span data-en>3 classes a week</span></td><td><span data-pt>50 €/mês</span><span data-en>€50/month</span></td></tr>
+    <tr><td><span data-pt>4 · 5 · 6 aulas (só Faro)</span><span data-en>4 · 5 · 6 classes (Faro only)</span></td><td>55 · 60 · 70 €</td></tr>
+    <tr><td>Tavira</td><td><span data-pt>30 €/mês</span><span data-en>€30/month</span></td></tr>
+  </table>
+  <p class="muted" style="font-size:15px"><span data-pt>Trimestre pago adiantado: menos 5 € por mês. Inscrição única de 15 € (inclui o seguro anual).</span><span data-en>Quarter paid in advance: €5 off per month. One-off registration fee of €15 (includes annual insurance).</span></p>
+  <div class="row">
+    <a class="btn" href="/experimentar/"><span data-pt>Marcar aula experimental</span><span data-en>Book a trial class</span></a>
+    <a class="btn ghost" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a."><span data-pt>Falar no WhatsApp</span><span data-en>Chat on WhatsApp</span></a>
   </div>
 </section>
 
-<!-- ============================== REGULARES ============================== -->
+<section id="eventos">
+  <p class="eyebrow"><span data-pt>Para além das aulas</span><span data-en>Beyond the classes</span></p>
+  <h2><span data-pt>Não é só <b>aulas</b></span><span data-en>It's not just <b>classes</b></span></h2>
+  <p><span data-pt>Dançar aprende-se na sala, mas acontece lá fora. Sociais todas as semanas, um encontro por mês e dois festivais por ano.</span><span data-en>You learn to dance in the studio, but it happens out there. Socials every week, a monthly gathering and two festivals a year.</span></p>
+  <a class="card" href="https://cafe.algarvedance.com"><h3>Café Latino</h3><p><span data-pt>Encontro social mensal ao domingo, na Casa do Povo da Conceição. Workshop, dança social, café e bolo.</span><span data-en>Monthly Sunday social at Casa do Povo da Conceição. Workshop, social dancing, coffee and cake.</span></p><span class="more"><span data-pt>Saber mais →</span><span data-en>Find out more →</span></span></a>
+  <div class="card"><h3><span data-pt>Social de sexta</span><span data-en>Friday social</span></h3><p><span data-pt>Castelo Bar, Faro, a partir das 22h30, entrada livre. Onde o que aprendeste na sala passa a servir para alguma coisa.</span><span data-en>Castelo Bar, Faro, from 10.30pm, free entry. Where what you learned in class starts to pay off.</span></p></div>
+  <a class="card" href="https://marfado.algarvedance.com"><h3>Marfado Latin Fest</h3><p><span data-pt>20 de março de 2027, Faro. O nosso festival.</span><span data-en>20 March 2027, Faro. Our festival.</span></p><span class="more"><span data-pt>Saber mais →</span><span data-en>Find out more →</span></span></a>
+  <a class="card" href="https://orgulhe.algarvedance.com"><h3>Orgulhe Dance Festival</h3><p><span data-pt>10 a 13 de junho de 2027, Tavira e Ilha de Tavira.</span><span data-en>10 to 13 June 2027, Tavira and Tavira Island.</span></p><span class="more"><span data-pt>Saber mais →</span><span data-en>Find out more →</span></span></a>
+  <p class="muted"><span data-pt>Aulas particulares e aulas para noivos: <a href="https://privates.algarvedance.com">fala connosco</a>.</span><span data-en>Private lessons and wedding dance classes: <a href="https://privates.algarvedance.com">get in touch</a>.</span></p>
+</section>
+
 <section>
-  <div class="wrap">
-    <div class="card rv" style="padding:clamp(30px,4.5vw,56px)">
-      <span class="eyebrow"><span data-pt>Aulas regulares</span><span data-en>Regular classes</span></span>
-      <h2><span data-pt>Por</span><span data-en>By the</span> <em><span data-pt>mensalidade</span><span data-en>month</span></em></h2>
-      <p class="big"><span data-pt>Desde 20 € por mês para uma aula por semana, com desconto progressivo a partir da segunda aula.</span><span data-en>From €20 a month for one class a week, with a progressive discount from the second class onwards.</span></p>
-      <p class="lede"><span data-pt>Aulas semanais em Faro, Tavira, Albufeira e Armação de Pêra. Inclui inscrição e seguro anual de 15 €. Diz-nos a cidade e o dia que te dão jeito.</span><span data-en>Weekly classes in Faro, Tavira, Albufeira and Armação de Pêra. Includes the €15 annual registration and insurance. Tell us the town and day that suit you.</span></p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="#experimentar"><span data-pt>Marcar aula experimental grátis</span><span data-en>Book a free trial class</span></a>
-        <a class="btn btn-ghost" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener"><span data-pt>Falar no WhatsApp</span><span data-en>Chat on WhatsApp</span></a>
-      </div>
+  <p class="eyebrow"><span data-pt>Dúvidas</span><span data-en>Questions</span></p>
+  <h2><span data-pt>Perguntas que toda a gente faz</span><span data-en>What everyone asks</span></h2>
+  <details class="faq"><summary><span data-pt>Preciso de levar par?</span><span data-en>Do I need a partner?</span></summary><p><span data-pt>Não. Trocamos de par em todas as aulas: é assim que se aprende a dançar com qualquer pessoa. A maior parte das pessoas vem sozinha.</span><span data-en>No. We rotate partners every class: that's how you learn to dance with anyone. Most people come on their own.</span></p></details>
+  <details class="faq"><summary><span data-pt>Nunca dancei nada. É mesmo para mim?</span><span data-en>I've never danced. Is this really for me?</span></summary><p><span data-pt>É exatamente para ti. As turmas de quarta são do zero: é a primeira vez de toda a gente ao mesmo tempo.</span><span data-en>It's exactly for you. The Wednesday classes start from zero: it's everyone's first time together.</span></p></details>
+  <details class="faq"><summary><span data-pt>Não tenho jeito nenhum.</span><span data-en>I have no talent at all.</span></summary><p><span data-pt>Jeito não é uma coisa que se tem, é uma coisa que se treina. Toda a gente que hoje dança bem nos sociais de Faro já disse esta frase.</span><span data-en>Talent isn't something you have, it's something you train. Everyone who dances well at the Faro socials today has said this too.</span></p></details>
+  <details class="faq"><summary><span data-pt>Tenho de me inscrever antes de aparecer?</span><span data-en>Do I need to sign up before coming?</span></summary><p><span data-pt>Na aula aberta de 6 de janeiro, não: apareces e pronto. Nos cursos e nas aulas experimentais, sim.</span><span data-en>For the open class on 6 January, no: just show up. For the courses and trial classes, yes.</span></p></details>
+  <details class="faq"><summary><span data-pt>Já danço. Posso experimentar uma aula?</span><span data-en>I already dance. Can I try a class?</span></summary><p><span data-pt>Sim, e é grátis. <a href="/experimentar/">Pede a aula experimental</a>: aceitamos 3 por mês, por isso convém não deixar para a última.</span><span data-en>Yes, and it's free. <a href="/experimentar/">Request a trial class</a>: we take 3 a month, so don't leave it to the last minute.</span></p></details>
+
+  <div class="final">
+    <h2><span data-pt>Do primeiro passo à <b>pista</b>.</span><span data-en>From the first step to the <b>dance floor</b>.</span></h2>
+    <p><span data-pt>Quarta, 6 de janeiro, 19h. Casa do Povo da Conceição, Faro. Grátis.</span><span data-en>Wednesday 6 January, 7pm. Casa do Povo da Conceição, Faro. Free.</span></p>
+    <div class="row">
+      <a class="btn red" data-cta="aula" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a."><span data-pt>Guardar o meu lugar</span><span data-en>Save my place</span></a>
+      <a class="btn" href="#cursos"><span data-pt>Ver os cursos</span><span data-en>See the courses</span></a>
     </div>
   </div>
 </section>
+</main>
 
-<!-- ============================== EVENTOS ============================== -->
-<section id="eventos" style="background:var(--surface)">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow"><span data-pt>Para além das aulas</span><span data-en>Beyond the classes</span></span>
-      <h2><span data-pt>Não é só</span><span data-en>It's not just</span> <em><span data-pt>aulas</span><span data-en>classes</span></em></h2>
-      <p class="lede"><span data-pt>Dançar aprende-se na sala, mas acontece lá fora. Socials todas as semanas, um encontro por mês e dois festivais por ano.</span><span data-en>You learn to dance in the room, but it happens outside it. Socials every week, a monthly gathering and two festivals a year.</span></p>
-    </div>
-    <div class="mini">
-      <a class="card course rv" href="https://cafe.algarvedance.com">
-        <h3><span data-pt>Café Latino</span><span data-en>Café Latino</span></h3>
-        <p><span data-pt>Encontro social mensal ao domingo, na Casa do Povo da Conceição. Workshop às 15h, dança social às 16h, café e bolo incluídos.<br><b>8 nov · 6 dez</b></span><span data-en>Monthly Sunday social at Casa do Povo da Conceição. Workshop at 3pm, social dancing at 4pm, coffee and cake included.<br><b>8 Nov · 6 Dec</b></span></p>
-        <span class="c-more"><span data-pt>Saber mais →</span><span data-en>Learn more →</span></span>
-      </a>
-      <div class="card rv">
-        <h3><span data-pt>Social de sexta</span><span data-en>Friday social</span></h3>
-        <p><span data-pt>Castelo Bar, Faro, a partir das 22h30, entrada livre. Onde tudo o que aprendeste na sala passa a servir para alguma coisa.</span><span data-en>Castelo Bar, Faro, from 10:30pm, free entry. Where everything you learned in class finally gets used.</span></p>
-      </div>
-      <a class="card course rv" href="https://marfado.algarvedance.com">
-        <h3><span data-pt>Marfado Latin Fest</span><span data-en>Marfado Latin Fest</span></h3>
-        <p><span data-pt>20 de março de 2027, Faro. O nosso festival.</span><span data-en>20 March 2027, Faro. Our own festival.</span></p>
-        <span class="c-more"><span data-pt>Saber mais →</span><span data-en>Learn more →</span></span>
-      </a>
-      <a class="card course rv" href="https://orgulhe.algarvedance.com">
-        <h3><span data-pt>Orgulhe Dance Festival</span><span data-en>Orgulhe Dance Festival</span></h3>
-        <p><span data-pt>10 a 13 de junho de 2027, Tavira e Ilha de Tavira.</span><span data-en>10–13 June 2027, Tavira and Tavira Island.</span></p>
-        <span class="c-more"><span data-pt>Saber mais →</span><span data-en>Learn more →</span></span>
-      </a>
-    </div>
-    <p class="note rv"><span data-pt>Aulas particulares e aulas para noivos — <a href="https://privates.algarvedance.com" style="color:var(--gold)">fala connosco</a>.</span><span data-en>Private lessons and wedding first-dance classes — <a href="https://privates.algarvedance.com" style="color:var(--gold)">get in touch</a>.</span></p>
+<footer><div class="wrap">
+  <b style="color:var(--ink)">Academia de Salsa do Algarve</b> · <span data-pt>Do primeiro passo à pista.</span><span data-en>From the first step to the dance floor.</span>
+  <div class="links">
+    <a href="https://wa.me/351912544500">WhatsApp · 912 544 500</a>
+    <a href="/experimentar/"><span data-pt>Aula experimental</span><span data-en>Trial class</span></a>
+    <a href="https://kizomba.algarvedance.com">Kizomba</a><a href="https://bachata.algarvedance.com">Bachata</a><a href="https://salsa.algarvedance.com"><span data-pt>Salsa em linha</span><span data-en>Linear salsa</span></a><a href="https://roda-casino.algarvedance.com"><span data-pt>Salsa cubana</span><span data-en>Cuban salsa</span></a>
+    <a href="https://cafe.algarvedance.com">Café Latino</a><a href="https://marfado.algarvedance.com">Marfado</a><a href="https://orgulhe.algarvedance.com">Orgulhe</a><a href="https://privates.algarvedance.com"><span data-pt>Aulas particulares</span><span data-en>Private lessons</span></a>
+    <a href="https://www.instagram.com/salsa_algarve/">@salsa_algarve</a>
   </div>
-</section>
+  © 2026 Academia de Salsa do Algarve
+</div></footer>
 
-<!-- ============================== FAQ ============================== -->
-<section>
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow"><span data-pt>Dúvidas</span><span data-en>Questions</span></span>
-      <h2><span data-pt>Perguntas que toda a</span><span data-en>What everyone</span> <em><span data-pt>gente faz</span><span data-en>asks</span></em></h2>
-    </div>
-    <div class="faq">
-      <details class="rv"><summary><span data-pt>Preciso de levar par?</span><span data-en>Do I need to bring a partner?</span></summary><p><span data-pt>Não. Trocamos de par em todas as aulas — é assim que se aprende a dançar com qualquer pessoa e não só com uma. A maior parte das pessoas vem sozinha.</span><span data-en>No. We rotate partners in every class — that's how you learn to dance with anyone, not just one person. Most people come on their own.</span></p></details>
-      <details class="rv"><summary><span data-pt>Nunca dancei nada. É mesmo para mim?</span><span data-en>I've never danced. Is this really for me?</span></summary><p><span data-pt>É exatamente para ti. As turmas de quarta-feira são do zero: ninguém na sala tem experiência e é a primeira vez de toda a gente ao mesmo tempo.</span><span data-en>It's exactly for you. Wednesday classes start from zero: nobody in the room has any experience, and it's everyone's first time at the same time.</span></p></details>
-      <details class="rv"><summary><span data-pt>Não tenho jeito nenhum.</span><span data-en>I have no rhythm at all.</span></summary><p><span data-pt>Jeito não é uma coisa que se tem, é uma coisa que se treina. Toda a gente que hoje dança bem nos socials de Faro já disse esta frase.</span><span data-en>Rhythm isn't something you have, it's something you train. Everyone who dances well at the socials in Faro today once said this exact sentence.</span></p></details>
-      <details class="rv"><summary><span data-pt>Tenho de me inscrever antes de aparecer?</span><span data-en>Do I have to sign up before showing up?</span></summary><p><span data-pt>Na aula aberta de 6 de janeiro, não. Apareces e pronto. Nos cursos sim, porque as turmas são de 12 pessoas.</span><span data-en>Not for the open class on 6 January — just show up. For the courses yes, because classes are capped at 12 people.</span></p></details>
-      <details class="rv"><summary><span data-pt>Já danço. Posso experimentar uma aula antes de me inscrever?</span><span data-en>I already dance. Can I try a class before signing up?</span></summary><p><span data-pt>Sim, e é grátis. <a href="#experimentar" style="color:var(--gold)">Pede a aula experimental</a>, escolhe a cidade e a aula, e nós combinamos o dia contigo. Aceitamos 3 por mês, por isso convém não deixar para a última.</span><span data-en>Yes, and it's free. <a href="#experimentar" style="color:var(--gold)">Request a trial class</a>, pick the town and the class, and we'll set the day with you. We take 3 a month, so don't leave it too late.</span></p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ============================== CTA FINAL ============================== -->
-<section class="cta">
-  <div class="wrap rv">
-    <h2 style="color:#fff"><span data-pt>Do primeiro passo à pista.</span><span data-en>From the first step to the floor.</span></h2>
-    <p class="big" style="color:rgba(255,255,255,.93);max-width:56ch;margin-left:auto;margin-right:auto"><span data-pt>Quarta, 6 de janeiro, 19h. Casa do Povo da Conceição, Faro. Grátis.</span><span data-en>Wednesday, 6 January, 7pm. Casa do Povo da Conceição, Faro. Free.</span></p>
-    <div class="btn-row" style="justify-content:center">
-      <a class="btn" style="background:#fff;color:var(--red)" data-cta="aula" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener"><span data-pt>Guardar o meu lugar</span><span data-en>Save my place</span></a>
-      <a class="btn" style="border-color:rgba(255,255,255,.45);color:#fff" href="#cursos"><span data-pt>Ver os cursos</span><span data-en>See the courses</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================== FOOTER ============================== -->
-<footer>
-  <div class="wrap">
-    <div class="f-grid">
-      <div>
-        <div class="f-logo">
-          <img src="/logo-asa.png" alt="" width="46" height="46" loading="lazy">
-          <span class="brand-txt">Algarve Dance<small>Academia Salsa Algarve</small></span>
-        </div>
-        <p style="margin-top:18px;font-size:14px;color:var(--secondary);max-width:34ch"><span data-pt>Escola de dança social no Algarve. Salsa, salsa cubana, bachata e kizomba.</span><span data-en>Social dance school in the Algarve. Salsa, Cuban salsa, bachata and kizomba.</span></p>
-        <p style="margin-top:14px;font-size:14px"><a href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener" style="color:var(--gold)">WhatsApp · 912 544 500</a></p>
-      </div>
-      <div class="f-links">
-        <a href="https://kizomba.algarvedance.com">Kizomba</a>
-        <a href="https://bachata.algarvedance.com">Bachata</a>
-        <a href="https://salsa.algarvedance.com"><span data-pt>Salsa em Linha</span><span data-en>Linear Salsa</span></a>
-        <a href="https://roda-casino.algarvedance.com"><span data-pt>Salsa Cubana</span><span data-en>Cuban Salsa</span></a>
-      </div>
-      <div class="f-links">
-        <a href="https://cafe.algarvedance.com">Café Latino</a>
-        <a href="https://marfado.algarvedance.com">Marfado Latin Fest</a>
-        <a href="https://orgulhe.algarvedance.com">Orgulhe Dance Festival</a>
-        <a href="https://privates.algarvedance.com"><span data-pt>Aulas particulares</span><span data-en>Private lessons</span></a>
-      </div>
-    </div>
-    <div class="f-bot">
-      <span>© 2026 Academia de Salsa do Algarve</span>
-      <span class="serif"><span data-pt>Do primeiro passo à pista.</span><span data-en>From the first step to the floor.</span></span>
-    </div>
-  </div>
-</footer>
-
-<a class="wa" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." target="_blank" rel="noopener" aria-label="WhatsApp" data-tip="912 544 500"><svg viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.86 1.21 3.06c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.8h-.02a9.8 9.8 0 0 1-4.98-1.37l-.36-.21-3.7.97.99-3.61-.23-.37a9.79 9.79 0 0 1-1.5-5.23c0-5.41 4.4-9.81 9.82-9.81 2.62 0 5.08 1.02 6.93 2.88a9.74 9.74 0 0 1 2.87 6.94c0 5.41-4.4 9.81-9.82 9.81M20.52 3.48A11.78 11.78 0 0 0 12.05 0C5.49 0 .16 5.33.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.85 11.85 0 0 0 5.69 1.45h.01c6.55 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.49-8.41"/></svg></a>
+<a class="wa" href="https://wa.me/351912544500?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20as%20aulas%20de%20dan%C3%A7a." aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg></a>
 
 <script>
 (function(){
-  var TALLY_INSCRICAO = "https://tally.so/r/8Nqo7Y";
-  var TALLY_AULA      = "https://tally.so/r/44RQBk";
-
-  var html = document.documentElement;
-
-  /* ---- escalão de preço pela data (cursos de janeiro 2027) ---- */
-  var FIM1 = new Date(2026,10,29,23,59,59);   /* fundadores até 29 nov */
-  var FIM2 = new Date(2027,0,6,23,59,59);     /* normal até 6 jan (inclui a aula aberta) */
-  var hoje = new Date();
-  var tier = hoje<=FIM1 ? 0 : (hoje<=FIM2 ? 1 : 2);
-  var TIERKEY = ['fundadores-jan27','normal-jan27','ultima-jan27'];
-  var P = [[45,80,99,115],[60,100,129,149],[70,115,149,174]];
-  var LAB_PT = ['Preço de fundador · até 29 nov','Preço normal · até 6 jan','Última hora · até 12 jan'];
-  var LAB_EN = ['Founder price · until 29 Nov','Standard price · until 6 Jan','Last minute · until 12 Jan'];
-  var NEXT_PT = ['A partir de 30 nov','A partir de 7 jan',''];
-  var NEXT_EN = ['From 30 Nov','From 7 Jan',''];
-
-  document.querySelectorAll('.tier').forEach(function(el,i){
-    el.classList.toggle('now', i===tier);
-    el.classList.toggle('past', i<tier);
+  /* escalão de preço pela data (cursos de janeiro 2027): Fundador até 20 dez, Normal até 6 jan, Última hora até 12 jan */
+  var TALLY_INSCRICAO="https://tally.so/r/8Nqo7Y", TALLY_AULA="https://tally.so/r/44RQBk";
+  var TIERKEY=['fundadores-jan27','normal-jan27','ultima-jan27'];
+  var hoje=new Date(),tier=2,tiers=document.querySelectorAll('#tiers .tier');
+  for(var i=0;i<tiers.length;i++){ if(hoje<=new Date(tiers[i].dataset.fim+'T23:59:59')){tier=i;break} }
+  tiers.forEach(function(t,i){
+    if(i===tier){t.classList.add('on');t.dataset.on=(window.getLang&&getLang()==='en')?'Current':'Em vigor'}
+    else if(i<tier)t.classList.add('off');
   });
-  function setTxt(el,pt,en){
-    if(!el) return;
-    var a=el.querySelector('[data-pt]'), b=el.querySelector('[data-en]');
-    if(a) a.textContent=pt; if(b) b.textContent=en;
-  }
-  var p=P[tier];
-  setTxt(document.querySelector('.hc-label'), LAB_PT[tier], LAB_EN[tier]);
-  var hp=document.querySelector('.hc-price'); if(hp) hp.innerHTML=p[0]+'<sup>€</sup>';
-  setTxt(document.querySelector('.hc-note'),
-    '1 curso · 8 aulas · '+(p[0]/8).toFixed(2).replace('.',',')+' € por aula',
-    '1 course · 8 classes · €'+(p[0]/8).toFixed(2)+' per class');
-  document.querySelectorAll('.hero-card .hc-p b').forEach(function(b,i){ b.textContent=p[i]+' €'; });
-  var nx=document.querySelector('.hero-card .hc-next');
-  if(nx){
-    if(tier===2){ nx.style.display='none'; var ho=document.querySelector('.hero-card .hc-open'); if(ho) ho.style.display='none'; }
-    else { setTxt(nx, NEXT_PT[tier], NEXT_EN[tier]); nx.querySelector('b').textContent=P[tier+1].join(' / ')+' €'; }
-  }
-
-  /* ---- CTAs para o Tally ---- */
+  window.onLang=function(l){var on=document.querySelector('.tier.on');if(on)on.dataset.on=l==='en'?'Current':'Em vigor'};
   var qs=new URLSearchParams(location.search);
   function build(base){
-    var u=new URL(base);
-    u.searchParams.set('escalao',TIERKEY[tier]);
-    u.searchParams.set('origem','site-home');
-    ['utm_source','utm_campaign','ref'].forEach(function(k){
-      if(qs.get(k)) u.searchParams.set(k,qs.get(k));
-    });
+    var u=new URL(base);u.searchParams.set('escalao',TIERKEY[tier]);u.searchParams.set('origem','site-home');
+    ['utm_source','utm_campaign','ref'].forEach(function(k){if(qs.get(k))u.searchParams.set(k,qs.get(k))});
     return u.toString();
   }
-  if(TALLY_AULA) document.querySelectorAll('[data-cta="aula"]').forEach(function(a){a.href=build(TALLY_AULA);});
-  if(TALLY_INSCRICAO) document.querySelectorAll('[data-cta="inscricao"]').forEach(function(a){a.href=build(TALLY_INSCRICAO);});
-
-
-  /* ---- aula experimental ---- */
-  /* Quando as 3 vagas do mês estiverem preenchidas, muda para false.
-     O formulário continua a receber pedidos, marcados como lista de espera. */
-  var VAGAS_ESTE_MES = true;
-
-  var AULAS = {
-    'Faro': [
-      ['ter','20h00','Kizomba','int'],['ter','20h45','Bachata','int'],['ter','21h30','Salsa','int'],
-      ['sex','19h00','Kizomba','int'],['sex','19h45','Bachata','int'],['sex','20h30','Salsa','int']
-    ],
-    'Tavira':          [['ter','18h00','Salsa','mix']],
-    'Albufeira':       [['qui','19h00','Kizomba','mix'],['qui','19h45','Bachata','mix'],['qui','20h30','Salsa','mix']],
-    'Armação de Pêra': [['seg','19h30','Kizomba','mix'],['seg','20h15','Bachata','mix'],['seg','21h00','Salsa','mix']]
-  };
-  var DIA = {pt:{seg:'Segunda',ter:'Terça',qui:'Quinta',sex:'Sexta'},en:{seg:'Monday',ter:'Tuesday',qui:'Thursday',sex:'Friday'}};
-  var NIV = {pt:{int:'Intermédio',mix:'Iniciados e intermédios'},en:{int:'Intermediate',mix:'Beginner & intermediate'}};
-  var EXP = {pt:['Nunca dancei','Menos de 1 ano','Mais de 1 ano'],
-             en:['Never danced','Under a year','Over a year']};
-  var TXT = {
-    pt:{escolhe:'Escolhe primeiro a cidade', aula:'Escolhe a aula',
-        int:'Esta turma é de nível intermédio: precisas de experiência nesta dança para a acompanhar.',
-        mix:'A esta hora há um grupo de iniciados e um de intermédios. Para o intermédio precisas de experiência.',
-        zero:'Se nunca dançaste, esta turma não é para ti: começa pela aula aberta grátis de 6 de janeiro, nas turmas do zero de quarta em Faro.',
-        falta:'Preenche os campos em falta.', mail:'Confirma o email.', erro:'O pedido não foi enviado. Tenta outra vez ou fala connosco no WhatsApp: 912 544 500.',
-        envia:'A enviar…', btn:'Pedir aula experimental', btnEspera:'Ficar na lista para o próximo mês'},
-    en:{escolhe:'Pick the town first', aula:'Pick the class',
-        int:'This is an intermediate group: you need experience in this dance to keep up.',
-        mix:'There is a beginner group and an intermediate group at this time. Intermediate needs experience.',
-        zero:"If you've never danced, this group isn't for you: start with the free open class on 6 January, at the Wednesday beginner classes in Faro.",
-        falta:'Fill in the missing fields.', mail:'Check the email address.', erro:"The request wasn't sent. Try again or message us on WhatsApp: +351 912 544 500.",
-        envia:'Sending…', btn:'Request my trial class', btnEspera:'Join the list for next month'}
-  };
-
-  var form=document.getElementById('trial-form');
-  var lang='pt', renderAulas=function(){};
-  if(form){
-    var fC=form.cidade, fA=form.aula, fE=form.experiencia, hint=document.getElementById('t-hint'),
-        msg=document.getElementById('t-msg'), btn=document.getElementById('t-btn'), done=document.getElementById('t-done');
-
-    ['utm_source','utm_campaign'].forEach(function(k){ if(qs.get(k)) form[k].value=qs.get(k); });
-    if(!VAGAS_ESTE_MES){ document.getElementById('t-full').hidden=false; form.lista_espera.value='sim'; }
-
-    function valor(c,a){ return c+' · '+DIA.pt[a[0]]+' '+a[1]+' · '+a[2]+' · '+NIV.pt[a[3]]; }
-    function nivelDe(v){ var r=null; Object.keys(AULAS).forEach(function(c){ AULAS[c].forEach(function(a){ if(valor(c,a)===v) r=a[3]; }); }); return r; }
-
-    renderAulas=function(){
-      var c=fC.value, keep=fA.value, L=lang;
-      fA.innerHTML='';
-      var o0=document.createElement('option'); o0.value=''; o0.textContent = c ? TXT[L].aula : TXT[L].escolhe; fA.appendChild(o0);
-      (AULAS[c]||[]).forEach(function(a){
-        var o=document.createElement('option'); o.value=valor(c,a);
-        o.textContent=a[2]+' · '+DIA[L][a[0]]+' '+a[1]+' · '+NIV[L][a[3]];
-        fA.appendChild(o);
-      });
-      fA.disabled=!c;
-      if(keep && nivelDe(keep) && keep.indexOf(c+' ·')===0) fA.value=keep;
-      var ev=fE.value; EXP[L].forEach(function(t,i){ fE.options[i+1].textContent=t; }); fE.value=ev;
-      fC.options[0].textContent = L==='pt' ? 'Escolhe' : 'Choose';
-      fE.options[0].textContent = L==='pt' ? 'Escolhe' : 'Choose';
-      btn.querySelector('[data-pt]').textContent = VAGAS_ESTE_MES ? TXT.pt.btn : TXT.pt.btnEspera;
-      btn.querySelector('[data-en]').textContent = VAGAS_ESTE_MES ? TXT.en.btn : TXT.en.btnEspera;
-      updateHint();
-    };
-    function updateHint(){
-      var n=nivelDe(fA.value), L=lang, t='', warn=false;
-      if(n==='int'){ t=TXT[L].int; warn=true; if(fE.value==='Nunca dancei') t+=' '+TXT[L].zero; }
-      else if(n==='mix'){ t=TXT[L].mix; }
-      hint.textContent=t; hint.hidden=!t; hint.classList.toggle('warn',warn);
-    }
-    fC.addEventListener('change',renderAulas);
-    fA.addEventListener('change',updateHint);
-    fE.addEventListener('change',updateHint);
-
-    form.addEventListener('submit',function(e){
-      e.preventDefault();
-      msg.hidden=true; msg.classList.remove('err');
-      var bad=null;
-      ['nome','cidade','experiencia','aula','telefone','email','consentimento'].forEach(function(k){
-        var f=form[k], ok = f.type==='checkbox' ? f.checked : f.value.trim()!=='';
-        f.setAttribute('aria-invalid', ok?'false':'true');
-        if(!ok && !bad) bad=f;
-      });
-      if(!bad && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim())){ bad=form.email; form.email.setAttribute('aria-invalid','true'); }
-      if(bad){ msg.textContent = bad===form.email && form.email.value ? TXT[lang].mail : TXT[lang].falta; msg.classList.add('err'); msg.hidden=false; bad.focus(); return; }
-
-      form.idioma.value=lang;
-      btn.disabled=true; var keepTxt=btn.innerHTML; btn.textContent=TXT[lang].envia;
-      fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
-        .then(function(r){
-          if(!r.ok) throw new Error(r.status);
-          form.hidden=true; done.hidden=false; done.focus();
-          if(window.fbq){ try{ fbq('track','Lead',{content_name:'home-aula-experimental'}); }catch(err){} }
-        })
-        .catch(function(){
-          btn.disabled=false; btn.innerHTML=keepTxt;
-          msg.textContent=TXT[lang].erro; msg.classList.add('err'); msg.hidden=false;
-        });
-    });
-  }
-
-  /* ---- idioma ---- */
-  var saved=null;
-  try{ saved = window.localStorage && localStorage.getItem('adlang'); }catch(e){}
-  function set(l){
-    html.lang=l; lang=l;
-    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l);});
-    try{ localStorage.setItem('adlang',l); }catch(e){}
-    var t=document.querySelector('title');
-    if(t&&t.dataset[l]) t.textContent=t.dataset[l];
-    renderAulas();
-  }
-  document.querySelectorAll('.lang button').forEach(function(b){
-    b.addEventListener('click',function(){ set(b.dataset.l); });
-  });
-  set(saved||(navigator.language&&navigator.language.slice(0,2)==='en'?'en':'pt'));
-
-  /* ---- reveal ---- */
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  },{threshold:.12,rootMargin:'0px 0px -40px'});
-  document.querySelectorAll('.rv').forEach(function(el,i){
-    el.style.transitionDelay=(Math.min(i%4,3)*0.07)+'s'; io.observe(el);
-  });
+  document.querySelectorAll('[data-cta="aula"]').forEach(function(a){a.href=build(TALLY_AULA)});
+  document.querySelectorAll('[data-cta="inscricao"]').forEach(function(a){a.href=build(TALLY_INSCRICAO)});
+  /* abrir a cidade quando se chega por #cidade-x */
+  function openHash(){var el=location.hash&&document.getElementById(location.hash.slice(1));if(el&&el.tagName==='DETAILS')el.open=true}
+  openHash();window.addEventListener('hashchange',openHash);
 })();
-</script>
-
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"DanceSchool",
-  "name":"Academia de Salsa do Algarve",
-  "alternateName":"Algarve Dance",
-  "url":"https://algarvedance.com/",
-  "telephone":"+351912544500",
-  "address":{"@type":"PostalAddress","streetAddress":"Casa do Povo da Conceição","addressLocality":"Faro","addressRegion":"Algarve","addressCountry":"PT"},
-  "areaServed":["Faro","Tavira","Albufeira","Armação de Pêra"]
-}
 </script>
 </body>
 </html>

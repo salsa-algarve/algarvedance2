@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-pt="Aula experimental grátis · Academia de Salsa do Algarve" data-en="Free trial class · Academia de Salsa do Algarve">Aula experimental grátis · Academia de Salsa do Algarve</title>
+<meta name="description" content="Já danças salsa, bachata ou kizomba? Experimenta uma aula grátis em Faro, Tavira, Albufeira ou Armação de Pêra. Só 3 por mês, só com marcação.">
+<link rel="canonical" href="https://algarvedance.com/experimentar/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://algarvedance.com/experimentar/">
+<meta property="og:title" content="Experimenta uma aula · Academia de Salsa do Algarve">
+<meta property="og:description" content="Aula experimental grátis numa turma normal. Só 3 por mês, só com marcação.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="/favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&family=Lora:ital,wght@1,500&display=swap">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/idioma.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="home" href="/"><img src="/logo-asa.png" alt=""><span class="nm">Academia de Salsa do Algarve</span></a>
+  <nav>
+    <a href="/#horario"><span data-pt>Horário</span><span data-en>Timetable</span></a>
+    <div class="lang"><button type="button" data-l="pt">PT</button><button type="button" data-l="en">EN</button></div>
+  </nav>
+</div></header>
+
+<main class="wrap">
+<section>
+  <p class="eyebrow"><span data-pt>Aula experimental grátis</span><span data-en>Free trial class</span></p>
+  <h1><span data-pt>Experimenta uma <b>aula</b>.</span><span data-en>Try a <b>class</b>.</span></h1>
+  <p class="lead"><span data-pt>Já danças? Vem a uma aula normal da turma e só depois decides.</span><span data-en>Already dance? Join a regular class and only then decide.</span></p>
+
+  <ul class="rules">
+    <li><b><span data-pt>Grátis e sem compromisso.</span><span data-en>Free, no strings attached.</span></b><span data-pt>Vens a uma aula normal da turma, com os alunos de sempre.</span><span data-en>You join a regular class, with the usual students.</span></li>
+    <li class="hot"><b><span data-pt>Só 3 por mês.</span><span data-en>Only 3 a month.</span></b><span data-pt>Aceitamos 3 aulas experimentais por mês, para não desequilibrar as turmas. Se o mês já estiver cheio, marcamos para o seguinte.</span><span data-en>We take 3 trial classes a month so the groups stay balanced. If this month is full, we'll book you for the next one.</span></li>
+    <li class="hot"><b><span data-pt>Só com marcação.</span><span data-en>Booking required.</span></b><span data-pt>Faz o pedido aqui e espera pela nossa confirmação do dia. Sem marcação não há aula experimental.</span><span data-en>Request it here and wait for us to confirm the day. No booking, no trial class.</span></li>
+    <li><b><span data-pt>Nível intermédio exige experiência.</span><span data-en>Intermediate needs experience.</span></b><span data-pt>As turmas intermédias são para quem já dança essa dança.</span><span data-en>Intermediate groups are for people who already dance that style.</span></li>
+    <li><b><span data-pt>Nunca dançaste?</span><span data-en>Never danced?</span></b><span data-pt>Então começa pela <a href="/#cursos">aula aberta grátis de 6 de janeiro</a>, nas turmas do zero de quarta em Faro. Aí não precisas de marcar.</span><span data-en>Then start with the <a href="/#cursos">free open class on 6 January</a>, at the Wednesday beginner classes in Faro. No booking needed there.</span></li>
+  </ul>
+</section>
+
+<section>
+  <h2><span data-pt>Pede a tua <b>aula</b></span><span data-en>Request your <b>class</b></span></h2>
+  <form id="trial-form" name="aula-experimental" method="POST" action="/obrigado/" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+    <input type="hidden" name="form-name" value="aula-experimental">
+    <input type="hidden" name="lista_espera" value="nao">
+    <input type="hidden" name="idioma" value="pt">
+    <input type="hidden" name="origem" value="site-experimentar">
+    <input type="hidden" name="utm_source" value="">
+    <input type="hidden" name="utm_campaign" value="">
+    <p class="hp"><label>Não preencher <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+
+    <div class="full" id="t-full" hidden><span data-pt>As 3 aulas experimentais deste mês já estão marcadas. Deixa o teu pedido e marcamos para o próximo mês.</span><span data-en>This month's 3 trial classes are already booked. Leave your request and we'll book you for next month.</span></div>
+
+    <label class="f" for="t-nome"><span data-pt>Nome</span><span data-en>Name</span></label>
+    <input type="text" id="t-nome" name="nome" autocomplete="name" required>
+
+    <label class="f" for="t-cidade"><span data-pt>Cidade</span><span data-en>Town</span></label>
+    <select id="t-cidade" name="cidade" required>
+      <option value="">—</option><option value="Faro">Faro</option><option value="Tavira">Tavira</option><option value="Albufeira">Albufeira</option><option value="Armação de Pêra">Armação de Pêra</option>
+    </select>
+
+    <label class="f" for="t-aula"><span data-pt>Aula</span><span data-en>Class</span></label>
+    <select id="t-aula" name="aula" required><option value="">—</option></select>
+
+    <label class="f" for="t-exp"><span data-pt>Experiência nesta dança</span><span data-en>Experience in this dance</span></label>
+    <select id="t-exp" name="experiencia" required>
+      <option value="">—</option>
+      <option value="Nunca dancei" data-en="Never danced">Nunca dancei</option>
+      <option value="Menos de 1 ano" data-en="Under a year">Menos de 1 ano</option>
+      <option value="Mais de 1 ano" data-en="Over a year">Mais de 1 ano</option>
+    </select>
+    <p class="hint" id="t-hint" role="status" hidden></p>
+
+    <label class="f" for="t-tel"><span data-pt>Telemóvel</span><span data-en>Phone</span></label>
+    <input type="tel" id="t-tel" name="telefone" autocomplete="tel" inputmode="tel" required>
+    <label class="f" for="t-email">Email</label>
+    <input type="email" id="t-email" name="email" autocomplete="email" required>
+
+    <label class="chk"><input type="checkbox" name="consentimento" value="sim" required><span><span data-pt>Aceito ser contactado pela Academia de Salsa do Algarve sobre esta aula.</span><span data-en>I agree to be contacted by Academia de Salsa do Algarve about this class.</span></span></label>
+    <p class="err" id="t-msg" role="alert" hidden></p>
+    <button class="btn red" type="submit" id="t-btn"></button>
+  </form>
+
+  <div id="t-done" hidden tabindex="-1" class="card">
+    <h3><span data-pt>Pedido enviado</span><span data-en>Request sent</span></h3>
+    <p><span data-pt>Vamos responder-te por WhatsApp ou email para combinar o dia da tua aula experimental. Só vens depois de confirmarmos.</span><span data-en>We'll reply by WhatsApp or email to set the day of your trial class. Please come only after we confirm.</span></p>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <b style="color:var(--ink)">Academia de Salsa do Algarve</b> · <a href="/">algarvedance.com</a> · <a href="https://wa.me/351912544500">WhatsApp · 912 544 500</a> · <a href="https://www.instagram.com/salsa_algarve/">@salsa_algarve</a>
+</div></footer>
+
+<script>
+(function(){
+  /* Quando as 3 vagas de um mês estiverem preenchidas, põe aqui esse mês («2026-12»).
+     Nesse mês o formulário passa a lista de espera; no mês seguinte volta a abrir sozinho. */
+  var MES_CHEIO = "";
+
+  var AULAS = {
+    'Faro': [['ter','20h00','Kizomba','int'],['ter','20h45','Bachata','int'],['ter','21h30','Salsa','int'],
+             ['sex','19h00','Kizomba','int'],['sex','19h45','Bachata','int'],['sex','20h30','Salsa','int']],
+    'Tavira': [['ter','18h00','Salsa','mix']],
+    'Albufeira': [['qui','19h00','Kizomba','mix'],['qui','19h45','Bachata','mix'],['qui','20h30','Salsa','mix']],
+    'Armação de Pêra': [['seg','19h30','Kizomba','mix'],['seg','20h15','Bachata','mix'],['seg','21h00','Salsa','mix']]
+  };
+  var DIA={pt:{seg:'Segunda',ter:'Terça',qui:'Quinta',sex:'Sexta'},en:{seg:'Monday',ter:'Tuesday',qui:'Thursday',sex:'Friday'}};
+  var NIV={pt:{int:'Intermédio',mix:'Iniciados e intermédios'},en:{int:'Intermediate',mix:'Beginner & intermediate'}};
+  var TXT={
+    pt:{escolhe:'Escolhe primeiro a cidade',aula:'Escolhe a aula',
+      int:'Esta turma é de nível intermédio: precisas de experiência nesta dança para a acompanhar.',
+      mix:'A esta hora há um grupo de iniciados e um de intermédios. Para o intermédio precisas de experiência.',
+      zero:'Se nunca dançaste, a aula experimental não é para ti: começa pela aula aberta grátis de 6 de janeiro, nas turmas do zero de quarta em Faro.',
+      falta:'Preenche os campos em falta.',mail:'Confirma o email.',
+      erro:'O pedido não foi enviado. Tenta outra vez ou fala connosco no WhatsApp: 912 544 500.',
+      envia:'A enviar…',btn:'Pedir aula experimental',btnEspera:'Ficar na lista para o próximo mês'},
+    en:{escolhe:'Pick the town first',aula:'Pick the class',
+      int:'This is an intermediate group: you need experience in this dance to keep up.',
+      mix:'There is a beginner group and an intermediate group at this time. Intermediate needs experience.',
+      zero:"If you've never danced, the trial class isn't for you: start with the free open class on 6 January, at the Wednesday beginner classes in Faro.",
+      falta:'Fill in the missing fields.',mail:'Check the email address.',
+      erro:"The request wasn't sent. Try again or message us on WhatsApp: +351 912 544 500.",
+      envia:'Sending…',btn:'Request my trial class',btnEspera:'Join the list for next month'}
+  };
+  var form=document.getElementById('trial-form'),fC=form.cidade,fA=form.aula,fE=form.experiencia,
+      hint=document.getElementById('t-hint'),msg=document.getElementById('t-msg'),btn=document.getElementById('t-btn'),done=document.getElementById('t-done');
+  var hoje=new Date(),mes=hoje.getFullYear()+'-'+String(hoje.getMonth()+1).padStart(2,'0');
+  var cheio=(MES_CHEIO===mes);
+  if(cheio){document.getElementById('t-full').hidden=false;form.lista_espera.value='sim'}
+  var qs=new URLSearchParams(location.search);
+  ['utm_source','utm_campaign'].forEach(function(k){if(qs.get(k))form[k].value=qs.get(k)});
+  if(!form.utm_source.value&&qs.get('ref'))form.utm_source.value=qs.get('ref');
+  function L(){return (window.getLang&&getLang())||'pt'}
+  function valor(c,a){return c+' · '+DIA.pt[a[0]]+' '+a[1]+' · '+a[2]+' · '+NIV.pt[a[3]]}
+  function nivelDe(v){var r=null;Object.keys(AULAS).forEach(function(c){AULAS[c].forEach(function(a){if(valor(c,a)===v)r=a[3]})});return r}
+  function renderAulas(){
+    var c=fC.value,keep=fA.value,l=L();fA.textContent='';
+    var o0=document.createElement('option');o0.value='';o0.textContent=c?TXT[l].aula:TXT[l].escolhe;fA.append(o0);
+    (AULAS[c]||[]).forEach(function(a){var o=document.createElement('option');o.value=valor(c,a);o.textContent=a[2]+' · '+DIA[l][a[0]]+' '+a[1]+' · '+NIV[l][a[3]];fA.append(o)});
+    fA.value=keep;if(fA.value!==keep)fA.value='';
+  }
+  function renderHint(){
+    var n=nivelDe(fA.value),l=L(),t='';
+    if(fE.value==='Nunca dancei')t=TXT[l].zero;else if(n)t=TXT[l][n];
+    hint.textContent=t;hint.hidden=!t;
+  }
+  function renderLang(){
+    var l=L();renderAulas();renderHint();
+    btn.textContent=cheio?TXT[l].btnEspera:TXT[l].btn;
+    Array.prototype.forEach.call(fE.options,function(o){if(o.value){o.textContent=l==='en'?o.dataset.en:o.value}});
+  }
+  var prev=window.onLang;window.onLang=function(l){if(prev)prev(l);renderLang()};
+  fC.addEventListener('change',function(){renderAulas();renderHint()});
+  fA.addEventListener('change',renderHint);fE.addEventListener('change',renderHint);
+  renderLang();
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();msg.hidden=true;
+    var bad=null;
+    ['nome','cidade','aula','experiencia','telefone','email'].forEach(function(k){if(!bad&&!form[k].value.trim())bad=form[k]});
+    if(!bad&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(form.email.value.trim()))bad=form.email;
+    if(!bad&&!form.consentimento.checked)bad=form.consentimento;
+    if(bad){msg.textContent=(bad===form.email&&form.email.value)?TXT[L()].mail:TXT[L()].falta;msg.hidden=false;bad.focus();return}
+    form.idioma.value=L();
+    btn.disabled=true;var keep=btn.textContent;btn.textContent=TXT[L()].envia;
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()})
+      .then(function(r){if(!r.ok)throw new Error(r.status);form.hidden=true;done.hidden=false;done.focus();
+        if(window.fbq){try{fbq('track','Lead',{content_name:'aula-experimental'})}catch(e){}}})
+      .catch(function(){btn.disabled=false;btn.textContent=keep;msg.textContent=TXT[L()].erro;msg.hidden=false});
+  });
+})();
+</script>
+</body>
+</html>
