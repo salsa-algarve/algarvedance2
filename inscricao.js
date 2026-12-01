@@ -14,6 +14,7 @@
     if(sel('danca'))L.push((en?'Dance: ':'Dança: ')+sel('danca'));
     if(sel('dia'))L.push((en?'Day: ':'Dia: ')+sel('dia'));
     if(sel('nivel'))L.push((en?'Level: ':'Nível: ')+sel('nivel'));
+    if(sel('int'))L.push((en?'Interested in: ':'Interesse: ')+sel('int'));
     if(v('msg'))L.push((en?'Message: ':'Mensagem: ')+v('msg'));
     if(window.fbq){try{fbq('track','Lead',{content_name:cidade.toLowerCase()+'-formulario',content_category:'formulario',content_type:f.danca&&f.danca.value||'indefinido',source_url:location.href})}catch(e){}}
     window.open('https://wa.me/351912544500?text='+encodeURIComponent(L.join('\n')),'_blank');
