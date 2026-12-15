@@ -273,7 +273,7 @@ src="https://www.facebook.com/tr?id=1887776615233593&ev=PageView&noscript=1"/></
   };
   if(fase==='aberto'){var pr=PRECO['t'+tier];document.querySelectorAll('.js-garantia').forEach(function(g){g.hidden=false;var b=g.querySelector('.js-garantia-preco');function put(l){b.textContent=l==='en'?pr[1]:pr[0]}put((window.getLang&&getLang())||'pt');var pv=window.onLang;window.onLang=function(l){if(pv)pv(l);put(l)}})}
   /* VAGAS: 12 vagas para inscrições novas por curso (os alunos da Cátia que voltam não contam; turma real até 16). Inscritos reais do Tally 8Nqo7Y. Atualizar no doc do dia. Só aparece com 4 ou menos vagas. */
-  var LUGARES=12, INSCRITOS={kizomba:0,bachata:0,linha:3,cubana:1}; /* atualizado 2026-12-09 */
+  var LUGARES=12, INSCRITOS={kizomba:1,bachata:1,linha:3,cubana:1}; /* atualizado 2026-12-15 (Tally 8Nqo7Y, 4 inscrições completas) */
   if(fase==='aberto'){document.querySelectorAll('.card[data-curso]').forEach(function(c){var n=INSCRITOS[c.dataset.curso]||0,l=LUGARES-n,b=c.querySelector('.js-vagas');if(l>4)return;function put(g){b.textContent=l<=0?(g==='en'?'Class full · waiting list':'Turma cheia · lista de espera'):(g==='en'?(l===1?'Last place':'Last '+l+' places'):(l===1?'Última vaga':'Últimas '+l+' vagas'))}put((window.getLang&&getLang())||'pt');b.hidden=false;var pv=window.onLang;window.onLang=function(g){if(pv)pv(g);put(g)}})}
   if(fase!=='espera')document.querySelectorAll('.js-cta-sub').forEach(function(e){e.hidden=true});
 })();
